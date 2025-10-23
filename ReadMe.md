@@ -58,7 +58,7 @@ A well-organized folder structure is key for future expansion.
 ```
 /shellsage/
 |
-├── data/
+├── database/
 |   ├── raw/                 # Raw command data (e.g., text files, web scrapes)
 |   └── processed/           # Cleaned & structured data (e.g., commands.json)
 |
