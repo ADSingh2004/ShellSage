@@ -10,9 +10,15 @@ from pydantic import BaseModel
 from typing import List, Optional, Dict
 import os
 from pathlib import Path
+from dotenv import load_dotenv
 
-# TODO: Import RAGPipeline when implemented
-# from ..core.rag_pipeline import RAGPipeline
+# Import RAGPipeline
+import sys
+sys.path.append(str(Path(__file__).parent.parent))
+from core.rag_pipeline import RAGPipeline
+
+# Load environment variables
+load_dotenv()
 
 app = FastAPI(
     title="ShellSage API",
@@ -50,8 +56,24 @@ class QueryResponse(BaseModel):
     source_commands: List[CommandSource]
 
 
-# TODO: Initialize RAG pipeline
-# rag_pipeline = RAGPipeline(vector_db_path="path/to/vector/db")
+# Initialize RAG pipeline
+vector_db_path = Path(__file__).parent.parent.parent / "database" / "vector_store"
+rag_pipeline = None
+
+@app.on_event("startup")
+async def startup_event():
+    """Initialize the RAG pipeline on startup."""
+    global rag_pipeline
+    try:
+        print("🚀 Initializing RAG pipeline...")
+        rag_pipeline = RAGPipeline(
+            vector_db_path=str(vector_db_path),
+            api_key=os.getenv("GOOGLE_API_KEY")
+        )
+        print("✅ RAG pipeline initialized successfully!")
+    except Exception as e:
+        print(f"❌ Failed to initialize RAG pipeline: {e}")
+        raise
 
 
 @app.get("/")
@@ -60,7 +82,8 @@ async def root():
     return {
         "message": "Welcome to ShellSage API",
         "status": "active",
-        "version": "1.0.0"
+        "version": "1.0.0",
+        "rag_pipeline_status": "initialized" if rag_pipeline else "not initialized"
     }
 
 
@@ -75,20 +98,23 @@ async def ask_question(request: QueryRequest):
     Returns:
         QueryResponse with the answer and source commands
     """
+    if not rag_pipeline:
+        raise HTTPException(status_code=503, detail="RAG pipeline not initialized")
+    
     try:
-        # TODO: Implement actual RAG pipeline call
-        # result = rag_pipeline.ask(request.query, request.platform_filter)
+        # Use RAG pipeline to get answer
+        result = rag_pipeline.ask(request.query, request.platform_filter)
         
-        # Placeholder response
         return QueryResponse(
-            question=request.query,
-            answer="This is a placeholder response. The RAG pipeline needs to be implemented.",
+            question=result["question"],
+            answer=result["answer"],
             source_commands=[
                 CommandSource(
-                    command="placeholder",
-                    platform="Git Bash",
-                    description="Placeholder command"
+                    command=cmd["command"],
+                    platform=cmd["platform"],
+                    description=cmd["description"]
                 )
+                for cmd in result["source_commands"]
             ]
         )
     except Exception as e:
