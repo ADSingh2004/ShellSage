@@ -1,0 +1,29 @@
+[
+    {
+        "command": "BITS",
+        "description": "Background Intelligent Transfer Service cmdlets.",
+        "platform": "PowerShell",
+        "example": "BITS",
+        "flags": [],
+        "category": "powershell",
+        "source_file": "powershell-commands-a-z.pdf"
+    },
+    {
+        "command": "IF",
+        "description": "Conditionally perform a command.",
+        "platform": "PowerShell",
+        "example": "IF",
+        "flags": [],
+        "category": "powershell",
+        "source_file": "powershell-commands-a-z.pdf"
+    },
+    {
+        "command": "A",
+        "description": "shorter list of Basic Windows PowerShell cmdlets.",
+        "platform": "PowerShell",
+        "example": "A",
+        "flags": [],
+        "category": "powershell",
+        "source_file": "powershell-commands-a-z.pdf"
+    }
+]

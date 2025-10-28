@@ -1,0 +1,2216 @@
+[
+    {
+        "command": "alias",
+        "description": "Create an alias +",
+        "platform": "Bash",
+        "example": "alias",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "apropos.",
+        "description": "Search Help manual pages (man -k)",
+        "platform": "Bash",
+        "example": "apropos.",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "apt",
+        "description": "Search for and install software packages (Debian/Ubuntu)",
+        "platform": "Bash",
+        "example": "apt",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "apt-get",
+        "description": "Search for and install software packages (Debian/Ubuntu)",
+        "platform": "Bash",
+        "example": "apt-get",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "aptitude",
+        "description": "Search for and install software packages (Debian/Ubuntu)",
+        "platform": "Bash",
+        "example": "aptitude",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "aspell",
+        "description": "Spell Checker",
+        "platform": "Bash",
+        "example": "aspell",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "awk",
+        "description": "Find and Replace text, database sort/validate/index",
+        "platform": "Bash",
+        "example": "awk",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "basename",
+        "description": "Strip directory and suffix from filenames",
+        "platform": "Bash",
+        "example": "basename",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "base32",
+        "description": "Base32 encode/decode data and print to standard output",
+        "platform": "Bash",
+        "example": "base32",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "base64",
+        "description": "Base64 encode/decode data and print to standard output",
+        "platform": "Bash",
+        "example": "base64",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "bash",
+        "description": "GNU Bourne-Again SHell",
+        "platform": "Bash",
+        "example": "bash",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "bind",
+        "description": "Set or display readline key and function bindings +",
+        "platform": "Bash",
+        "example": "bind",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "break",
+        "description": "Exit from a loop +",
+        "platform": "Bash",
+        "example": "break",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "builtin",
+        "description": "Run a shell builtin",
+        "platform": "Bash",
+        "example": "builtin",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "bzip2",
+        "description": "Compress or decompress named file(s)",
+        "platform": "Bash",
+        "example": "bzip2",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "cal",
+        "description": "Display a calendar",
+        "platform": "Bash",
+        "example": "cal",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "caller",
+        "description": "Return the context of any active subroutine call +",
+        "platform": "Bash",
+        "example": "caller",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "case",
+        "description": "Conditionally perform a command",
+        "platform": "Bash",
+        "example": "case",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "cat",
+        "description": "Concatenate and print (display) the content of files",
+        "platform": "Bash",
+        "example": "cat",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "cfdisk",
+        "description": "Partition table manipulator for Linux",
+        "platform": "Bash",
+        "example": "cfdisk",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "chattr",
+        "description": "Change file attributes on a Linux file system",
+        "platform": "Bash",
+        "example": "chattr",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "chgrp",
+        "description": "Change group ownership",
+        "platform": "Bash",
+        "example": "chgrp",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "chmod",
+        "description": "Change access permissions",
+        "platform": "Bash",
+        "example": "chmod",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "chown",
+        "description": "Change file owner and group",
+        "platform": "Bash",
+        "example": "chown",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "chpasswd",
+        "description": "Update passwords in batch mode",
+        "platform": "Bash",
+        "example": "chpasswd",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "chroot",
+        "description": "Run a command with a different root directory",
+        "platform": "Bash",
+        "example": "chroot",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "chkconfig",
+        "description": "System services (runlevel)",
+        "platform": "Bash",
+        "example": "chkconfig",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "cksum",
+        "description": "Print CRC checksum and byte counts",
+        "platform": "Bash",
+        "example": "cksum",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "clear",
+        "description": "Clear the terminal screen/console (ncurses)",
+        "platform": "Bash",
+        "example": "clear",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "clear_console",
+        "description": "Clear the terminal screen/console (bash)",
+        "platform": "Bash",
+        "example": "clear_console",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "cmp.",
+        "description": "Compare two files",
+        "platform": "Bash",
+        "example": "cmp.",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "comm",
+        "description": "Compare two sorted files line by line",
+        "platform": "Bash",
+        "example": "comm",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "command",
+        "description": "Run a command - ignoring shell functions +",
+        "platform": "Bash",
+        "example": "command",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "continue",
+        "description": "Resume the next iteration of a loop *",
+        "platform": "Bash",
+        "example": "continue",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "cpio",
+        "description": "Copy files to and from archives",
+        "platform": "Bash",
+        "example": "cpio",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "cron",
+        "description": "Daemon to execute scheduled commands",
+        "platform": "Bash",
+        "example": "cron",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "crontab",
+        "description": "Schedule a command to run at a later time",
+        "platform": "Bash",
+        "example": "crontab",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "csplit",
+        "description": "Split a file into context-determined pieces",
+        "platform": "Bash",
+        "example": "csplit",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "curl",
+        "description": "Transfer data from or to a server",
+        "platform": "Bash",
+        "example": "curl",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "cut",
+        "description": "Divide a file into several parts",
+        "platform": "Bash",
+        "example": "cut",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "date",
+        "description": "Display or change the date & time",
+        "platform": "Bash",
+        "example": "date",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "ddrescue",
+        "description": "Data recovery tool",
+        "platform": "Bash",
+        "example": "ddrescue",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "declare",
+        "description": "Declare variables and give them attributes +",
+        "platform": "Bash",
+        "example": "declare",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "diff",
+        "description": "Display the differences between two files",
+        "platform": "Bash",
+        "example": "diff",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "diff3.",
+        "description": "Show differences among three files",
+        "platform": "Bash",
+        "example": "diff3.",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "dir",
+        "description": "Briefly list directory contents",
+        "platform": "Bash",
+        "example": "dir",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "dircolors",
+        "description": "Colour setup for 'Is'",
+        "platform": "Bash",
+        "example": "dircolors",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "dirname",
+        "description": "Convert a full pathname to just a path",
+        "platform": "Bash",
+        "example": "dirname",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "dirs",
+        "description": "Display list of remembered directories",
+        "platform": "Bash",
+        "example": "dirs",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "dos2unix",
+        "description": "Windows/MAC to UNIX text file format converter",
+        "platform": "Bash",
+        "example": "dos2unix",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "dmesg",
+        "description": "Print kernel & driver messages",
+        "platform": "Bash",
+        "example": "dmesg",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "dpkg",
+        "description": "Package manager (Debian/Ubuntu).",
+        "platform": "Bash",
+        "example": "dpkg",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "echo",
+        "description": "Display message on screen *",
+        "platform": "Bash",
+        "example": "echo",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "egrep",
+        "description": "Search file(s) for lines that match an extended expression",
+        "platform": "Bash",
+        "example": "egrep",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "eject",
+        "description": "Eject removable media",
+        "platform": "Bash",
+        "example": "eject",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "enable",
+        "description": "Enable and disable builtin shell commands +",
+        "platform": "Bash",
+        "example": "enable",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "env",
+        "description": "Environment variables",
+        "platform": "Bash",
+        "example": "env",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "ethtool",
+        "description": "Ethernet card settings",
+        "platform": "Bash",
+        "example": "ethtool",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "eval",
+        "description": "Evaluate several commands/arguments",
+        "platform": "Bash",
+        "example": "eval",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "exec",
+        "description": "Execute a command",
+        "platform": "Bash",
+        "example": "exec",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "exit",
+        "description": "Exit the shell",
+        "platform": "Bash",
+        "example": "exit",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "expand",
+        "description": "Convert tabs to spaces",
+        "platform": "Bash",
+        "example": "expand",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "export",
+        "description": "Set an environment variable",
+        "platform": "Bash",
+        "example": "export",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "expr",
+        "description": "Evaluate expressions",
+        "platform": "Bash",
+        "example": "expr",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "false",
+        "description": "Do nothing, unsuccessfully",
+        "platform": "Bash",
+        "example": "false",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "fdformat",
+        "description": "Low-level format a floppy disk",
+        "platform": "Bash",
+        "example": "fdformat",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "fdisk",
+        "description": "Partition table manipulator for Linux",
+        "platform": "Bash",
+        "example": "fdisk",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "fgrep",
+        "description": "Search file(s) for lines that match a fixed string",
+        "platform": "Bash",
+        "example": "fgrep",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "file",
+        "description": "Determine file type",
+        "platform": "Bash",
+        "example": "file",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "find",
+        "description": "Search for files that meet a desired criteria",
+        "platform": "Bash",
+        "example": "find",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "fmt",
+        "description": "Reformat paragraph text",
+        "platform": "Bash",
+        "example": "fmt",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "fold",
+        "description": "Wrap text to fit a specified width",
+        "platform": "Bash",
+        "example": "fold",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "for",
+        "description": "Expand words, and execute commands",
+        "platform": "Bash",
+        "example": "for",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "format",
+        "description": "Format disks or tapes",
+        "platform": "Bash",
+        "example": "format",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "free",
+        "description": "Display memory usage",
+        "platform": "Bash",
+        "example": "free",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "fsck",
+        "description": "File system consistency check and repair",
+        "platform": "Bash",
+        "example": "fsck",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "ftp",
+        "description": "File Transfer Protocol",
+        "platform": "Bash",
+        "example": "ftp",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "function",
+        "description": "Define Function Macros",
+        "platform": "Bash",
+        "example": "function",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "fuser",
+        "description": "Identify/kill the process that is accessing a file",
+        "platform": "Bash",
+        "example": "fuser",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "gawk",
+        "description": "Find and Replace text within file(s)",
+        "platform": "Bash",
+        "example": "gawk",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "getopts",
+        "description": "Parse positional parameters",
+        "platform": "Bash",
+        "example": "getopts",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "getfacl",
+        "description": "Get file access control lists",
+        "platform": "Bash",
+        "example": "getfacl",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "grep",
+        "description": "Search file(s) for lines that match a given pattern",
+        "platform": "Bash",
+        "example": "grep",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "groupadd",
+        "description": "Add a user security group",
+        "platform": "Bash",
+        "example": "groupadd",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "groupdel",
+        "description": "Delete a group",
+        "platform": "Bash",
+        "example": "groupdel",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "groupmod",
+        "description": "Modify a group",
+        "platform": "Bash",
+        "example": "groupmod",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "groups",
+        "description": "Print group names a user is in",
+        "platform": "Bash",
+        "example": "groups",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "gzip",
+        "description": "Compress or decompress named file(s)",
+        "platform": "Bash",
+        "example": "gzip",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "hash",
+        "description": "Remember the full pathname of a name argument",
+        "platform": "Bash",
+        "example": "hash",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "head",
+        "description": "Output the first part of file(s)",
+        "platform": "Bash",
+        "example": "head",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "help",
+        "description": "Display help for a built-in command +",
+        "platform": "Bash",
+        "example": "help",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "history",
+        "description": "Command History",
+        "platform": "Bash",
+        "example": "history",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "hostname",
+        "description": "Print or set system name",
+        "platform": "Bash",
+        "example": "hostname",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "htop",
+        "description": "Interactive process viewer",
+        "platform": "Bash",
+        "example": "htop",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "iconv",
+        "description": "Convert the character set of a file",
+        "platform": "Bash",
+        "example": "iconv",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "ifconfig",
+        "description": "Configure a network interface",
+        "platform": "Bash",
+        "example": "ifconfig",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "ifdown",
+        "description": "Stop a network interface",
+        "platform": "Bash",
+        "example": "ifdown",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "ifup",
+        "description": "Start a network interface up",
+        "platform": "Bash",
+        "example": "ifup",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "import",
+        "description": "Capture an X server screen and save the image to file",
+        "platform": "Bash",
+        "example": "import",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "install",
+        "description": "Copy files and set attributes",
+        "platform": "Bash",
+        "example": "install",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "iostat",
+        "description": "Report CPU and i/o statistics",
+        "platform": "Bash",
+        "example": "iostat",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "jobs",
+        "description": "List active jobs +",
+        "platform": "Bash",
+        "example": "jobs",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "join",
+        "description": "Join lines on a common field",
+        "platform": "Bash",
+        "example": "join",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "kill",
+        "description": "Kill a process by specifying its PID",
+        "platform": "Bash",
+        "example": "kill",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "killall",
+        "description": "Kill processes by name",
+        "platform": "Bash",
+        "example": "killall",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "klist",
+        "description": "List cached Kerberos tickets",
+        "platform": "Bash",
+        "example": "klist",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "less",
+        "description": "Display output one screen at a time",
+        "platform": "Bash",
+        "example": "less",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "let",
+        "description": "Perform arithmetic on shell variables +",
+        "platform": "Bash",
+        "example": "let",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "link",
+        "description": "Create a link to a file",
+        "platform": "Bash",
+        "example": "link",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "local",
+        "description": "Create a function variable +",
+        "platform": "Bash",
+        "example": "local",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "login",
+        "description": "Login to the computer",
+        "platform": "Bash",
+        "example": "login",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "logname",
+        "description": "Print current login name",
+        "platform": "Bash",
+        "example": "logname",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "logout",
+        "description": "Exit a login shell +",
+        "platform": "Bash",
+        "example": "logout",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "look",
+        "description": "Display lines beginning with a given string",
+        "platform": "Bash",
+        "example": "look",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "lsattr",
+        "description": "List file attributes on a Linux second extended file system",
+        "platform": "Bash",
+        "example": "lsattr",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "lsof",
+        "description": "List open files",
+        "platform": "Bash",
+        "example": "lsof",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "make",
+        "description": "Recompile a group of programs",
+        "platform": "Bash",
+        "example": "make",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "man",
+        "description": "Help manual",
+        "platform": "Bash",
+        "example": "man",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "mapfile",
+        "description": "Read lines from standard input into an indexed array variable +",
+        "platform": "Bash",
+        "example": "mapfile",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "md5sum",
+        "description": "Compute and check MD5 message digest",
+        "platform": "Bash",
+        "example": "md5sum",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "mkdir",
+        "description": "Create new folder(s)",
+        "platform": "Bash",
+        "example": "mkdir",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "mkfifo",
+        "description": "Make FIFOs (named pipes)",
+        "platform": "Bash",
+        "example": "mkfifo",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "mkfile",
+        "description": "Make a file",
+        "platform": "Bash",
+        "example": "mkfile",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "mkisofs",
+        "description": "Create a hybrid ISO9660/JOLIET/HFS filesystem",
+        "platform": "Bash",
+        "example": "mkisofs",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "mknod",
+        "description": "Make block or character special files",
+        "platform": "Bash",
+        "example": "mknod",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "mktemp",
+        "description": "Make a temporary file",
+        "platform": "Bash",
+        "example": "mktemp",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "more",
+        "description": "Display output one screen at a time",
+        "platform": "Bash",
+        "example": "more",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "most",
+        "description": "Browse or page through a text file",
+        "platform": "Bash",
+        "example": "most",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "mount",
+        "description": "Mount a file system",
+        "platform": "Bash",
+        "example": "mount",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "mtools",
+        "description": "Manipulate MS-DOS files",
+        "platform": "Bash",
+        "example": "mtools",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "mtr",
+        "description": "Network diagnostics (traceroute/ping)",
+        "platform": "Bash",
+        "example": "mtr",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "mmv",
+        "description": "Mass Move and rename (files)",
+        "platform": "Bash",
+        "example": "mmv",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "netstat",
+        "description": "Networking connections/stats",
+        "platform": "Bash",
+        "example": "netstat",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "nft",
+        "description": "nftables for packet filtering and classification",
+        "platform": "Bash",
+        "example": "nft",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "nice",
+        "description": "Set the priority of a command or job",
+        "platform": "Bash",
+        "example": "nice",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "nohup",
+        "description": "Run a command immune to hangups",
+        "platform": "Bash",
+        "example": "nohup",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "notify-send",
+        "description": "Send desktop notifications",
+        "platform": "Bash",
+        "example": "notify-send",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "nslookup",
+        "description": "Query Internet name servers interactively",
+        "platform": "Bash",
+        "example": "nslookup",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "open",
+        "description": "Open a file in its default application",
+        "platform": "Bash",
+        "example": "open",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "passwd",
+        "description": "Modify a user password",
+        "platform": "Bash",
+        "example": "passwd",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "paste",
+        "description": "Merge lines of files",
+        "platform": "Bash",
+        "example": "paste",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "pathchk",
+        "description": "Check file name portability",
+        "platform": "Bash",
+        "example": "pathchk",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "ping",
+        "description": "Test a network connection",
+        "platform": "Bash",
+        "example": "ping",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "pgrep",
+        "description": "List processes by name",
+        "platform": "Bash",
+        "example": "pgrep",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "pkill",
+        "description": "Kill processes by name",
+        "platform": "Bash",
+        "example": "pkill",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "popd",
+        "description": "Restore the previous value of the current directory",
+        "platform": "Bash",
+        "example": "popd",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "printcap",
+        "description": "Printer capability database",
+        "platform": "Bash",
+        "example": "printcap",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "printenv",
+        "description": "Print environment variables",
+        "platform": "Bash",
+        "example": "printenv",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "printf",
+        "description": "Format and print data +",
+        "platform": "Bash",
+        "example": "printf",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "pushd",
+        "description": "Save and then change the current directory",
+        "platform": "Bash",
+        "example": "pushd",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "pwd",
+        "description": "Print Working Directory",
+        "platform": "Bash",
+        "example": "pwd",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "quota",
+        "description": "Display disk usage and limits",
+        "platform": "Bash",
+        "example": "quota",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "quotacheck",
+        "description": "Scan a file system for disk usage",
+        "platform": "Bash",
+        "example": "quotacheck",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "ram",
+        "description": "ram disk device",
+        "platform": "Bash",
+        "example": "ram",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "rar",
+        "description": "Archive files with compression",
+        "platform": "Bash",
+        "example": "rar",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "rcp",
+        "description": "Copy files between two machines",
+        "platform": "Bash",
+        "example": "rcp",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "readarray",
+        "description": "Read from stdin into an array variable +",
+        "platform": "Bash",
+        "example": "readarray",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "readonly",
+        "description": "Mark variables/functions as readonly",
+        "platform": "Bash",
+        "example": "readonly",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "reboot",
+        "description": "Reboot the system",
+        "platform": "Bash",
+        "example": "reboot",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "rename",
+        "description": "Rename files",
+        "platform": "Bash",
+        "example": "rename",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "renice",
+        "description": "Alter priority of running processes",
+        "platform": "Bash",
+        "example": "renice",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "remsync.",
+        "description": "Synchronize remote files via email",
+        "platform": "Bash",
+        "example": "remsync.",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "return",
+        "description": "Exit a shell function",
+        "platform": "Bash",
+        "example": "return",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "rev",
+        "description": "Reverse lines of a file",
+        "platform": "Bash",
+        "example": "rev",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "rmdir",
+        "description": "Remove folder(s)",
+        "platform": "Bash",
+        "example": "rmdir",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "rsync",
+        "description": "Remote file copy (Synchronize file trees)",
+        "platform": "Bash",
+        "example": "rsync",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "screen",
+        "description": "Multiplex terminal, run remote shells via ssh",
+        "platform": "Bash",
+        "example": "screen",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "scp",
+        "description": "Secure copy (remote file copy)",
+        "platform": "Bash",
+        "example": "scp",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "sdiff",
+        "description": "Merge two files interactively",
+        "platform": "Bash",
+        "example": "sdiff",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "sed",
+        "description": "Stream Editor",
+        "platform": "Bash",
+        "example": "sed",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "select",
+        "description": "Accept user choices via keyboard input",
+        "platform": "Bash",
+        "example": "select",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "seq",
+        "description": "Print numeric sequences",
+        "platform": "Bash",
+        "example": "seq",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "set",
+        "description": "Manipulate shell variables and functions",
+        "platform": "Bash",
+        "example": "set",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "setfacl",
+        "description": "Set file access control lists.",
+        "platform": "Bash",
+        "example": "setfacl",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "sftp",
+        "description": "Secure File Transfer Program",
+        "platform": "Bash",
+        "example": "sftp",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "sha256sum",
+        "description": "Compute and check SHA256 (256-bit) checksums",
+        "platform": "Bash",
+        "example": "sha256sum",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "shift",
+        "description": "Shift positional parameters",
+        "platform": "Bash",
+        "example": "shift",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "shopt",
+        "description": "Shell Options",
+        "platform": "Bash",
+        "example": "shopt",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "shuf",
+        "description": "Generate random permutations",
+        "platform": "Bash",
+        "example": "shuf",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "shutdown",
+        "description": "Shutdown or restart Linux",
+        "platform": "Bash",
+        "example": "shutdown",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "sleep",
+        "description": "Delay for a specified time",
+        "platform": "Bash",
+        "example": "sleep",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "sort",
+        "description": "Sort text files",
+        "platform": "Bash",
+        "example": "sort",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "source",
+        "description": "Run commands from a file '.' +",
+        "platform": "Bash",
+        "example": "source",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "split",
+        "description": "Split a file into fixed-size pieces",
+        "platform": "Bash",
+        "example": "split",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "ssh",
+        "description": "Secure Shell client (remote login program)",
+        "platform": "Bash",
+        "example": "ssh",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "stat",
+        "description": "Display file or file system status",
+        "platform": "Bash",
+        "example": "stat",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "strace",
+        "description": "Trace system calls and signals",
+        "platform": "Bash",
+        "example": "strace",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "sudo",
+        "description": "Execute a command as another user",
+        "platform": "Bash",
+        "example": "sudo",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "sum",
+        "description": "Print a checksum for a file",
+        "platform": "Bash",
+        "example": "sum",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "suspend",
+        "description": "Suspend execution of this shell +",
+        "platform": "Bash",
+        "example": "suspend",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "sync",
+        "description": "Synchronize data on disk with memory",
+        "platform": "Bash",
+        "example": "sync",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "tabs",
+        "description": "Set tabs on a terminal",
+        "platform": "Bash",
+        "example": "tabs",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "tac",
+        "description": "Concatenate and write files in reverse",
+        "platform": "Bash",
+        "example": "tac",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "tail",
+        "description": "Output the last part of a file",
+        "platform": "Bash",
+        "example": "tail",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "tar",
+        "description": "Store, list or extract files in an archive",
+        "platform": "Bash",
+        "example": "tar",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "tee",
+        "description": "Redirect output to multiple files",
+        "platform": "Bash",
+        "example": "tee",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "test",
+        "description": "Evaluate a conditional expression",
+        "platform": "Bash",
+        "example": "test",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "time",
+        "description": "Measure Program running time",
+        "platform": "Bash",
+        "example": "time",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "timeout",
+        "description": "Run a command with a time limit",
+        "platform": "Bash",
+        "example": "timeout",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "times",
+        "description": "User and system times",
+        "platform": "Bash",
+        "example": "times",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "tmux",
+        "description": "Terminal multiplexer",
+        "platform": "Bash",
+        "example": "tmux",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "touch",
+        "description": "Change file timestamps",
+        "platform": "Bash",
+        "example": "touch",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "top",
+        "description": "List processes running on the system",
+        "platform": "Bash",
+        "example": "top",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "tput",
+        "description": "Set terminal-dependent capabilities, colour, position",
+        "platform": "Bash",
+        "example": "tput",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "traceroute",
+        "description": "Trace Route to Host",
+        "platform": "Bash",
+        "example": "traceroute",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "trap",
+        "description": "Execute a command when the shell receives a signal +",
+        "platform": "Bash",
+        "example": "trap",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "true",
+        "description": "Do nothing, successfully",
+        "platform": "Bash",
+        "example": "true",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "tsort",
+        "description": "Topological sort",
+        "platform": "Bash",
+        "example": "tsort",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "tty",
+        "description": "Print filename of terminal on stdin",
+        "platform": "Bash",
+        "example": "tty",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "type",
+        "description": "Describe a command +",
+        "platform": "Bash",
+        "example": "type",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "ulimit",
+        "description": "Limit user resources +",
+        "platform": "Bash",
+        "example": "ulimit",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "umask",
+        "description": "Users file creation mask",
+        "platform": "Bash",
+        "example": "umask",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "umount",
+        "description": "Unmount a device",
+        "platform": "Bash",
+        "example": "umount",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "unalias",
+        "description": "Remove an alias +",
+        "platform": "Bash",
+        "example": "unalias",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "uname",
+        "description": "Print system information",
+        "platform": "Bash",
+        "example": "uname",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "unexpand",
+        "description": "Convert spaces to tabs",
+        "platform": "Bash",
+        "example": "unexpand",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "uniq",
+        "description": "Uniquify files",
+        "platform": "Bash",
+        "example": "uniq",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "units",
+        "description": "Convert units from one scale to another",
+        "platform": "Bash",
+        "example": "units",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "unix2dos",
+        "description": "UNIX to Windows or MAC text file format converter",
+        "platform": "Bash",
+        "example": "unix2dos",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "unrar",
+        "description": "Extract files from a rar archive",
+        "platform": "Bash",
+        "example": "unrar",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "unset",
+        "description": "Remove variable or function names",
+        "platform": "Bash",
+        "example": "unset",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "unshar",
+        "description": "Unpack shell archive scripts",
+        "platform": "Bash",
+        "example": "unshar",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "until",
+        "description": "Execute commands (until error)",
+        "platform": "Bash",
+        "example": "until",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "uptime",
+        "description": "Show uptime",
+        "platform": "Bash",
+        "example": "uptime",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "useradd",
+        "description": "Create new user account",
+        "platform": "Bash",
+        "example": "useradd",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "userdel",
+        "description": "Delete a user account",
+        "platform": "Bash",
+        "example": "userdel",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "usermod",
+        "description": "Modify user account",
+        "platform": "Bash",
+        "example": "usermod",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "users",
+        "description": "List users currently logged in",
+        "platform": "Bash",
+        "example": "users",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "uuencode",
+        "description": "Encode a binary file",
+        "platform": "Bash",
+        "example": "uuencode",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "uudecode",
+        "description": "Decode a file created by uuencode",
+        "platform": "Bash",
+        "example": "uudecode",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "vdir",
+        "description": "Verbosely list directory contents (‘Is -| -b')",
+        "platform": "Bash",
+        "example": "vdir",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "vmstat",
+        "description": "Report virtual memory statistics",
+        "platform": "Bash",
+        "example": "vmstat",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "wait",
+        "description": "Wait for a process to complete +",
+        "platform": "Bash",
+        "example": "wait",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "watch",
+        "description": "Execute/display a program periodically",
+        "platform": "Bash",
+        "example": "watch",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "whereis",
+        "description": "Search the user's $path, man pages and source files for a program",
+        "platform": "Bash",
+        "example": "whereis",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "which",
+        "description": "Search the user’s $path for a program file",
+        "platform": "Bash",
+        "example": "which",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "while",
+        "description": "Execute commands",
+        "platform": "Bash",
+        "example": "while",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "who",
+        "description": "Print all usernames currently logged in",
+        "platform": "Bash",
+        "example": "who",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "whoami",
+        "description": "Print the current user id and name (‘id -un')",
+        "platform": "Bash",
+        "example": "whoami",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "wget",
+        "description": "Retrieve web pages or files via HTTP, HTTPS or FTP.",
+        "platform": "Bash",
+        "example": "wget",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "write",
+        "description": "Send a message to another user",
+        "platform": "Bash",
+        "example": "write",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "xargs",
+        "description": "Execute utility, passing constructed argument list(s)",
+        "platform": "Bash",
+        "example": "xargs",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "xdg-open",
+        "description": "Open a file or URL in the user’s preferred application.",
+        "platform": "Bash",
+        "example": "xdg-open",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "xxd",
+        "description": "Make a hexdump or do the reverse",
+        "platform": "Bash",
+        "example": "xxd",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "yes",
+        "description": "Print a string until interrupted",
+        "platform": "Bash",
+        "example": "yes",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    },
+    {
+        "command": "zip",
+        "description": "Package and compress (archive) files",
+        "platform": "Bash",
+        "example": "zip",
+        "flags": [],
+        "category": "bash",
+        "source_file": "linux-bash-command-a-z.pdf"
+    }
+]

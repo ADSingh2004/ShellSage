@@ -1,0 +1,1685 @@
+[
+    {
+        "command": "git",
+        "description": "- the stupid content tracker",
+        "platform": "Git Bash",
+        "example": "git",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "git",
+        "description": "[-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]",
+        "platform": "Git Bash",
+        "example": "git",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "high-level",
+        "description": "operations and full access to internals.",
+        "platform": "Git Bash",
+        "example": "high-level",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "learn",
+        "description": "more about individual Git commands with \"git help command. gitcli[7] manual page gives you an overview of",
+        "platform": "Git Bash",
+        "example": "learn",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "the",
+        "description": "command-line command syntax.",
+        "platform": "Git Bash",
+        "example": "the",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "A",
+        "description": "formatted and hyperlinked copy of the latest Git documentation can be viewed at",
+        "platform": "Git Bash",
+        "example": "A",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "command.",
+        "description": "If --he1p is also given, it takes precedence over --version.",
+        "platform": "Git Bash",
+        "example": "command.",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "available",
+        "description": "commands are printed. If a Git command is named this option will bring up the manual page for that",
+        "platform": "Git Bash",
+        "example": "available",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "because",
+        "description": "git --help ... is converted internallyinto git help ....",
+        "platform": "Git Bash",
+        "example": "because",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "each",
+        "description": "subsequent non-absolute -c <path> is interpreted relative to the preceding -Cc <path>. If <path> is",
+        "platform": "Git Bash",
+        "example": "each",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "present",
+        "description": "but empty, e.g. -c_\"\", then the current working directory is left unchanged.",
+        "platform": "Git Bash",
+        "example": "present",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "interpretations",
+        "description": "of the path names would be made relative to the working directory caused by the -c option. For",
+        "platform": "Git Bash",
+        "example": "interpretations",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "example",
+        "description": "the following invocations are equivalent:",
+        "platform": "Git Bash",
+        "example": "example",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "git",
+        "description": "--git-dir=a.git --work-tree=b -C c status",
+        "platform": "Git Bash",
+        "example": "git",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "git",
+        "description": "--git-dir=c/a.git --work-tree=c/b status",
+        "platform": "Git Bash",
+        "example": "git",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "like",
+        "description": "[f00]bar would in a config file). Including the equals but with an empty value (like git -c foo.bar=",
+        "platform": "Git Bash",
+        "example": "like",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "environment",
+        "description": "variable from which to retrieve the value. Unlike ~c there is no shortcut for directly setting the value",
+        "platform": "Git Bash",
+        "example": "environment",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "operating",
+        "description": "systems where other processes might be able to read your command line (eg.",
+        "platform": "Git Bash",
+        "example": "operating",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "part",
+        "description": "of the value, but not e.g. ur 1 .<base>. insteadof where the sensitive information can be part of the key.",
+        "platform": "Git Bash",
+        "example": "part",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "GIT_EXEC_PATH",
+        "description": "environment variable. If no path is given, git will print the current setting and then exit.",
+        "platform": "Git Bash",
+        "example": "GIT_EXEC_PATH",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "configuration",
+        "description": "options (see the \"Configuration Mechanism\" section below).",
+        "platform": "Git Bash",
+        "example": "configuration",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "variable.",
+        "description": "It can be an absolute path or relative path to current working directory.",
+        "platform": "Git Bash",
+        "example": "variable.",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "repository",
+        "description": "discovery that tries to find a directory with \".git\" subdirectory (which is how the repository and the top-",
+        "platform": "Git Bash",
+        "example": "repository",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "level",
+        "description": "of the working tree are discovered), and tells Git that you are at the top level of the working tree. If you are",
+        "platform": "Git Bash",
+        "example": "level",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "not",
+        "description": "at the top-level directory of the working tree, you should tell Git where the top-level of the working tree is,",
+        "platform": "Git Bash",
+        "example": "not",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "with",
+        "description": "the --work-tree=<path> option (or GIT_WORK_TREE environment variable)",
+        "platform": "Git Bash",
+        "example": "with",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "can",
+        "description": "also be controlled by setting the GIT_WORK_TREE environment variable and the core.worktree",
+        "platform": "Git Bash",
+        "example": "can",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "configuration",
+        "description": "variable (see core.worktree in git-config[1] for a more detailed discussion).",
+        "platform": "Git Bash",
+        "example": "configuration",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "GIT_NO_REPLACE_",
+        "description": "OBJECTS environment variable with any value. See git-replace[1] for more information.",
+        "platform": "Git Bash",
+        "example": "GIT_NO_REPLACE_",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "environment",
+        "description": "variable to 1.",
+        "platform": "Git Bash",
+        "example": "environment",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "GIT_LITERAL_PATHSPECS",
+        "description": "environment variable to 1.",
+        "platform": "Git Bash",
+        "example": "GIT_LITERAL_PATHSPECS",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "variable",
+        "description": "to 1. Enabling globbing on individual pathspecs can be done using pathspec magic \":(glob)\"",
+        "platform": "Git Bash",
+        "example": "variable",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "GIT_ATTR_SOURCE",
+        "description": "environment variable.",
+        "platform": "Git Bash",
+        "example": "GIT_ATTR_SOURCE",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "A",
+        "description": "portable graphical interface to Git",
+        "platform": "Git Bash",
+        "example": "A",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "A",
+        "description": "tool for managing large Git repositories",
+        "platform": "Git Bash",
+        "example": "A",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "ACVS",
+        "description": "server emulator for Git",
+        "platform": "Git Bash",
+        "example": "ACVS",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "command",
+        "description": "does not update your branch. The command can also be used to restore files in the index from",
+        "platform": "Git Bash",
+        "example": "command",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "git",
+        "description": "reset can also be used to restore the index, overlapping with git restore.",
+        "platform": "Git Bash",
+        "example": "git",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "alternative",
+        "description": "porcelains. Developers of such porcelains might start by reading about git-update-index[1] and git-read-",
+        "platform": "Git Bash",
+        "example": "alternative",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "more",
+        "description": "stable than Porcelain level commands, because these commands are primarily for scripted use. The interface",
+        "platform": "Git Bash",
+        "example": "more",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "objects",
+        "description": "and references between repositories.",
+        "platform": "Git Bash",
+        "example": "objects",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "A",
+        "description": "Git core tutorial for developers",
+        "platform": "Git Bash",
+        "example": "A",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "A",
+        "description": "Git Glossary",
+        "platform": "Git Bash",
+        "example": "A",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "A",
+        "description": "tutorial introduction to Git",
+        "platform": "Git Bash",
+        "example": "A",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "A",
+        "description": "tutorial introduction to Git: part two",
+        "platform": "Git Bash",
+        "example": "A",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "directly.",
+        "description": "See --user-formats in git-help[1] for more details on the criteria.",
+        "platform": "Git Bash",
+        "example": "directly.",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "developer-interfaces",
+        "description": "in git-help[1].",
+        "platform": "Git Bash",
+        "example": "developer-interfaces",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "file",
+        "description": "may look like this:",
+        "platform": "Git Bash",
+        "example": "file",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "name",
+        "description": "= \"Junio C Hamano\"",
+        "platform": "Git Bash",
+        "example": "name",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "email",
+        "description": "= \"gitster@pobox.com\"",
+        "platform": "Git Bash",
+        "example": "email",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "list",
+        "description": "and more details about the configuration mechanism.",
+        "platform": "Git Bash",
+        "example": "list",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "operate",
+        "description": "on a <tree> object but automatically dereferences <commit> and <tag> objects that point at a <tree>.",
+        "platform": "Git Bash",
+        "example": "operate",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "operate",
+        "description": "on a <commit> object but automatically dereferences <tag> objects that point at a <commit>.",
+        "platform": "Git Bash",
+        "example": "operate",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "indicates",
+        "description": "the head of the current branch.",
+        "platform": "Git Bash",
+        "example": "indicates",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "variables",
+        "description": "marked as \"Boolean\" take their values the same way as Boolean valued configuration variables, i.e., \"true\",",
+        "platform": "Git Bash",
+        "example": "variables",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "equal",
+        "description": "to: $SHOMEDRIVESHOMEPATH if both SHOMEDRIVE and $HOMEPATH exist; otherwise SUSERPROFILE if",
+        "platform": "Git Bash",
+        "example": "equal",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "SUSERPROF",
+        "description": "ILE exists.",
+        "platform": "Git Bash",
+        "example": "SUSERPROF",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "existing",
+        "description": "index files. By default index file version 2 or 3 is used. See git-update-index[1] for more information.",
+        "platform": "Git Bash",
+        "example": "existing",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "underneath",
+        "description": "- otherwise the default SGIT_DIR/objects directory is used.",
+        "platform": "Git Bash",
+        "example": "underneath",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "variable",
+        "description": "specifies a \":\" separated (on Windows \";\" separated) list of Git object directories which can be used to",
+        "platform": "Git Bash",
+        "example": "variable",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "search",
+        "description": "for Git objects. New objects will not be written to these directories.",
+        "platform": "Git Bash",
+        "example": "search",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "trailing",
+        "description": "double-quotes and respecting backslash escapes. E.g., the value \"path-with-\\\"-and-:-in-",
+        "platform": "Git Bash",
+        "example": "trailing",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "option",
+        "description": "and the core.worktree configuration variable.",
+        "platform": "Git Bash",
+        "example": "option",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "into",
+        "description": "while looking for a repository directory (useful for excluding slow-loading network directories). It will not",
+        "platform": "Git Bash",
+        "example": "into",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "exclude",
+        "description": "the current working directory or a GIT_DIR set on the command line or in the environment. Normally,",
+        "platform": "Git Bash",
+        "example": "exclude",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "the",
+        "description": "current directory. However, if even this access is slow, you can add an empty entry to the list to tell Git that the",
+        "platform": "Git Bash",
+        "example": "the",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "subsequent",
+        "description": "entries are not symlinks and needn’t be resolved; eg.,",
+        "platform": "Git Bash",
+        "example": "subsequent",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "GIT_CEILING",
+        "description": "DIRECTORIES=/maybe/symlink: :/very/slow/non/symlink.",
+        "platform": "Git Bash",
+        "example": "GIT_CEILING",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "parent",
+        "description": "directories to find the top of the working tree, but by default it does not cross filesystem boundaries. This",
+        "platform": "Git Bash",
+        "example": "parent",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "GIT_CEILING",
+        "description": "DIRECTORIES, this will not affect an explicit repository directory set via GIT_DIR or on the",
+        "platform": "Git Bash",
+        "example": "GIT_CEILING",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "instead.",
+        "description": "Worktree-specific files such as HEAD or index are taken from $GIT_DIR. See gitrepository-layout[5] and",
+        "platform": "Git Bash",
+        "example": "instead.",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "when",
+        "description": "cloning and the setting of the remote repository is always used. The default is \"shai\". See --object-",
+        "platform": "Git Bash",
+        "example": "when",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "format",
+        "description": "in git-init[1].",
+        "platform": "Git Bash",
+        "example": "format",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "default",
+        "description": "is \"files\". See --ref-format in git-init[1].",
+        "platform": "Git Bash",
+        "example": "default",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "reflogs.",
+        "description": "Overrides the user. name and author .name configuration settings.",
+        "platform": "Git Bash",
+        "example": "reflogs.",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "reflogs.",
+        "description": "Overrides the user. name and committer.name configuration settings.",
+        "platform": "Git Bash",
+        "example": "reflogs.",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "configuration",
+        "description": "setting has been set.",
+        "platform": "Git Bash",
+        "example": "configuration",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "created.",
+        "description": "This takes precedence over any \"-U\" or \"--unified\" option value passed on the Git diff command line.",
+        "platform": "Git Bash",
+        "example": "created.",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "and",
+        "description": "Git does not use its builtin diff machinery. For a path that is added, removed, or modified,",
+        "platform": "Git Bash",
+        "example": "and",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "GIT_EXTERNAL_DIFF",
+        "description": "is called with 7 parameters:",
+        "platform": "Git Bash",
+        "example": "GIT_EXTERNAL_DIFF",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "path",
+        "description": "old-file old-hex old-mode new-file new-hex new-mode",
+        "platform": "Git Bash",
+        "example": "path",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "are",
+        "description": "files GIT_EXTERNAL_DIFF can use to read the contents of <old|new>,",
+        "platform": "Git Bash",
+        "example": "are",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "are",
+        "description": "the 40-hexdigit SHA-1 hashes,",
+        "platform": "Git Bash",
+        "example": "are",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "are",
+        "description": "the octal representation of the file modes.",
+        "platform": "Git Bash",
+        "example": "are",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "not",
+        "description": "worry about unlinking the temporary file — it is removed when GIT_EXTERNAL_DIFF exits.",
+        "platform": "Git Bash",
+        "example": "not",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "GIT",
+        "description": "_DIFF_PATH TOTAL are set.",
+        "platform": "Git Bash",
+        "example": "GIT",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "exit",
+        "description": "code 0 if it considers the input files to be equal or 1 if it considers them to be different, like diff (1) . If itis",
+        "platform": "Git Bash",
+        "example": "exit",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "set",
+        "description": "to false, which is the default, then the command is expected to return exit code o regardless of equality. Any",
+        "platform": "Git Bash",
+        "example": "set",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "other",
+        "description": "exit code causes Git to report a fatal error.",
+        "platform": "Git Bash",
+        "example": "other",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "A",
+        "description": "1-based counter incremented by one for every path.",
+        "platform": "Git Bash",
+        "example": "A",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "A",
+        "description": "number controlling the amount of output shown by the recursive merge strategy. Overrides merge.verbosity.",
+        "platform": "Git Bash",
+        "example": "A",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "launch",
+        "description": "a pager. See also the core. pager option in git-config[1].",
+        "platform": "Git Bash",
+        "example": "launch",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "interactive",
+        "description": "mode, an editor is to be launched. See also git-var[1] and the core. editor option in git-config[1].",
+        "platform": "Git Bash",
+        "example": "interactive",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "instead",
+        "description": "of ssh when they need to connect to a remote system. The command-line parameters passed to the",
+        "platform": "Git Bash",
+        "example": "instead",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "configured",
+        "description": "command are determined by the ssh variant. See ssh. variant option in git-config[1] for details.",
+        "platform": "Git Bash",
+        "example": "configured",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "SGIT_SSH_COMMAND",
+        "description": "takes precedence over $GIT_SSH, and is interpreted by the shell, which allows additional",
+        "platform": "Git Bash",
+        "example": "SGIT_SSH_COMMAND",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "arguments",
+        "description": "to be included. $GIT SSH on the other hand must be just the path to a program (which can be a",
+        "platform": "Git Bash",
+        "example": "arguments",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "wrapper",
+        "description": "shell script, if additional arguments are needed).",
+        "platform": "Git Bash",
+        "example": "wrapper",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "ssh",
+        "description": "documentation for further details.",
+        "platform": "Git Bash",
+        "example": "ssh",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "overrides",
+        "description": "the config setting ssh. variant that serves the same purpose.",
+        "platform": "Git Bash",
+        "example": "overrides",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "fetching",
+        "description": "or pushing over HTTPS.",
+        "platform": "Git Bash",
+        "example": "fetching",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "HTTP",
+        "description": "or IMAP authentication) will call this program with a suitable prompt as command-line argument and read",
+        "platform": "Git Bash",
+        "example": "HTTP",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "the",
+        "description": "password from its STDOUT. See also the core.askPass option in git-config[1].",
+        "platform": "Git Bash",
+        "example": "the",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "HTTP",
+        "description": "authentication).",
+        "platform": "Git Bash",
+        "example": "HTTP",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "GIT_CONFIG_SYSTEM",
+        "description": "is set, the system config file defined at build time (usually /etc/gitconfig) will not be",
+        "platform": "Git Bash",
+        "example": "GIT_CONFIG_SYSTEM",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "the",
+        "description": "respective level.",
+        "platform": "Git Bash",
+        "example": "the",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "environment",
+        "description": "variable can be used along with $HOME and $XDG_CONFIG_HOME to create a predictable",
+        "platform": "Git Bash",
+        "example": "environment",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "environment",
+        "description": "for a picky script, or you can set it to true to temporarily avoid using a buggy /etc/gitconfig file",
+        "platform": "Git Bash",
+        "example": "environment",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "while",
+        "description": "waiting for someone with sufficient permissions to fix it.",
+        "platform": "Git Bash",
+        "example": "while",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "git",
+        "description": "rev-list, git log, git check-attr and git check-ignore will force a flush of the output stream",
+        "platform": "Git Bash",
+        "example": "git",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "after",
+        "description": "each record have been flushed. If this variable is set to false, the output of these commands will be done",
+        "platform": "Git Bash",
+        "example": "after",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "using",
+        "description": "completely buffered I/O. If this environment variable is not set, Git will choose buffered or record-oriented",
+        "platform": "Git Bash",
+        "example": "using",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "flushing",
+        "description": "based on whether stdout appears to be redirected to a file or not.",
+        "platform": "Git Bash",
+        "example": "flushing",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "path",
+        "description": "and will try to append the trace messages to it.",
+        "platform": "Git Bash",
+        "example": "path",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "for",
+        "description": "available trace output options.",
+        "platform": "Git Bash",
+        "example": "for",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "negotiation",
+        "description": "or other protocol issues. Tracing is turned off at a packet starting with \"PACK\" (but see",
+        "platform": "Git Bash",
+        "example": "negotiation",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "GIT_TRACE_PACKFILE",
+        "description": "below). See GIT_TRACE for available trace output options.",
+        "platform": "Git Bash",
+        "example": "GIT_TRACE_PACKFILE",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "GIT_TRACE",
+        "description": "PACKFILE=/tmp/my.pack) rather than displaying it on the terminal or mixing it with other trace",
+        "platform": "Git Bash",
+        "example": "GIT_TRACE",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "available",
+        "description": "trace output options.",
+        "platform": "Git Bash",
+        "example": "available",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "setup",
+        "description": "phase. See GI'T_ TRACE for available trace output options.",
+        "platform": "Git Bash",
+        "example": "setup",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "available",
+        "description": "trace output options.",
+        "platform": "Git Bash",
+        "example": "available",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "transport",
+        "description": "protocol. This is similar to doing curl --trace-ascii on the command line. See GIT_TRACE for",
+        "platform": "Git Bash",
+        "example": "transport",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "available",
+        "description": "trace output options.",
+        "platform": "Git Bash",
+        "example": "available",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "format",
+        "description": "for human readability.",
+        "platform": "Git Bash",
+        "example": "format",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "path",
+        "description": "and will try to append the trace messages to it. If the path already exists and is a directory, the trace",
+        "platform": "Git Bash",
+        "example": "path",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "messages",
+        "description": "will be written to files (one per process) in that directory, named according to the last component of the",
+        "platform": "Git Bash",
+        "example": "messages",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "SID",
+        "description": "and an optional counter (to avoid filename collisions).",
+        "platform": "Git Bash",
+        "example": "SID",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "the",
+        "description": "path as a Unix Domain Socket. The socket type can be either st ream or dgram.",
+        "platform": "Git Bash",
+        "example": "the",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "trace",
+        "description": "output options and Trace2 documentation for full details.",
+        "platform": "Git Bash",
+        "example": "trace",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "understanding",
+        "description": "nesting regions. See GIT_TRACE2 for available trace output options and Trace2 documentation",
+        "platform": "Git Bash",
+        "example": "understanding",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "for",
+        "description": "full details.",
+        "platform": "Git Bash",
+        "example": "for",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "patterns.",
+        "description": "For example, running GIT_LITERAL_PATHSPECS=1 git log -- *.c' will search for commits that",
+        "platform": "Git Bash",
+        "example": "patterns.",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "touch",
+        "description": "the path *.c, not any paths that the glob * .c matches. You might want this if you are feeding literal paths",
+        "platform": "Git Bash",
+        "example": "touch",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "typically",
+        "description": "the name of the high-level command that updated the ref), in addition to the old and new values of the",
+        "platform": "Git Bash",
+        "example": "typically",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "ref.",
+        "description": "A scripted Porcelain command can use set_reflog_action helper function in git-sh-setup to set its name",
+        "platform": "Git Bash",
+        "example": "ref.",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "refs.",
+        "description": "Normally Git will try to include any such refs, which may cause some operations to fail. This is usually",
+        "platform": "Git Bash",
+        "example": "refs.",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "broken",
+        "description": "refs (and thus considering the history they point to as not worth saving). The default value is 1 (i.e., be",
+        "platform": "Git Bash",
+        "example": "broken",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "paranoid",
+        "description": "about detecting and aborting all operations). You should not normally need to set this to 0, but it may be",
+        "platform": "Git Bash",
+        "example": "paranoid",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "useful",
+        "description": "when trying to salvage data from a corrupted repository.",
+        "platform": "Git Bash",
+        "example": "useful",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "database.",
+        "description": "This is done to avoid issues with stale commit-graphs that contain references to already-deleted",
+        "platform": "Git Bash",
+        "example": "database.",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "check",
+        "description": "so that stale commits will never be returned from the commit-graph at the cost of performance.",
+        "platform": "Git Bash",
+        "example": "check",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "protocols",
+        "description": "has protocol.<name>.allow set to always (overriding any existing configuration). See the",
+        "platform": "Git Bash",
+        "example": "protocols",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "description",
+        "description": "of protocol.allow in git-config[1] for more details.",
+        "platform": "Git Bash",
+        "example": "description",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "configured",
+        "description": "to the user state. This is useful to restrict recursive submodule initialization from an untrusted",
+        "platform": "Git Bash",
+        "example": "configured",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "repository",
+        "description": "or for programs which feed potentially-untrusted URLS to git commands. See git-config[1] for more",
+        "platform": "Git Bash",
+        "example": "repository",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "optional",
+        "description": "values <key> [=<value>]. Presence of unknown keys and values must be ignored.",
+        "platform": "Git Bash",
+        "example": "optional",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "propagated",
+        "description": "automatically when accessing local repositories (i.e., file: // ora filesystem path), as well as over",
+        "platform": "Git Bash",
+        "example": "propagated",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "pass",
+        "description": "this variable (e.g., by using AcceptEnv GIT_PROTOCOL with OpenSSH).",
+        "platform": "Git Bash",
+        "example": "pass",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "protocol",
+        "description": "(but may miss out on some performance improvements or features). This variable currently only affects",
+        "platform": "Git Bash",
+        "example": "protocol",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "clones",
+        "description": "and fetches; it is not yet used for pushes (but may be in the future).",
+        "platform": "Git Bash",
+        "example": "clones",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "any",
+        "description": "optional sub-operations that require taking a lock. For example, this will prevent git status from",
+        "platform": "Git Bash",
+        "example": "any",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "refreshing",
+        "description": "the index as a side effect. This is useful for processes running in the background which do not want to",
+        "platform": "Git Bash",
+        "example": "refreshing",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "cause",
+        "description": "lock contention with other operations on the repository. Defaults to 1.",
+        "platform": "Git Bash",
+        "example": "cause",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "variables.",
+        "description": "This is particularly useful in multi-threaded applications where the canonical way to pass standard",
+        "platform": "Git Bash",
+        "example": "variables.",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "handles",
+        "description": "via CreateProcess() is not an option because it would require the handles to be marked inheritable",
+        "platform": "Git Bash",
+        "example": "handles",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "primary",
+        "description": "intended use case is to use named pipes for communication (e.g. \\\\. \\pipe\\my-git-stdin-123).",
+        "platform": "Git Bash",
+        "example": "primary",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "GIT_REDIRECT_STDERR",
+        "description": "is 2>&1, standard error will be redirected to the same handle as standard output.",
+        "platform": "Git Bash",
+        "example": "GIT_REDIRECT_STDERR",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "GIT_PRINT_SHA1_",
+        "description": "ELLIPSIS (deprecated)",
+        "platform": "Git Bash",
+        "example": "GIT_PRINT_SHA1_",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "considered",
+        "description": "adequate and support for it is likely to be removed in the foreseeable future (along with the variable).",
+        "platform": "Git Bash",
+        "example": "considered",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "may",
+        "description": "help them get out of problematic situations or take advantage of new features. Users can disable individual",
+        "platform": "Git Bash",
+        "example": "may",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "messages",
+        "description": "using the advice. * config keys. These messages may be disruptive to tools that execute Git processes,",
+        "platform": "Git Bash",
+        "example": "messages",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "versions",
+        "description": "may fail when this option is not understood. The environment variable will be ignored by Git versions",
+        "platform": "Git Bash",
+        "example": "versions",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "that",
+        "description": "do not understand it.)",
+        "platform": "Git Bash",
+        "example": "that",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "A",
+        "description": "Git project normally consists of a working directory with a \".git\" subdirectory at the top level. The .git directory",
+        "platform": "Git Bash",
+        "example": "A",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "history",
+        "description": "such as tags and branch heads.",
+        "platform": "Git Bash",
+        "example": "history",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "other",
+        "description": "trees to build up directory hierarchies; and commits, which each reference a single tree and some number of",
+        "platform": "Git Bash",
+        "example": "other",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "merges",
+        "description": "of independent lines of development.",
+        "platform": "Git Bash",
+        "example": "merges",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "are",
+        "description": "globally unique. The entire history leading up to a commit can be vouched for by signing just that commit. A",
+        "platform": "Git Bash",
+        "example": "are",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "fourth",
+        "description": "object type, the tag, is provided for this purpose.",
+        "platform": "Git Bash",
+        "example": "fourth",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "name",
+        "description": "of another ref (the latter is called a \"symbolic ref\"). Refs with names beginning refs/head/ contain the",
+        "platform": "Git Bash",
+        "example": "name",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "SHA-1",
+        "description": "name of the most recent commit (or \"head\") of a branch under development. SHA-1 names of tags of interest",
+        "platform": "Git Bash",
+        "example": "SHA-1",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "are",
+        "description": "stored under refs/tags/. A symbolic ref named HEAD contains the name of the currently checked-out",
+        "platform": "Git Bash",
+        "example": "are",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "object",
+        "description": "represents the contents of the file as of the head of the current branch. The attributes (last modified time,",
+        "platform": "Git Bash",
+        "example": "object",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "found",
+        "description": "by comparing these attributes. The index may be updated with new content, and new commits may be",
+        "platform": "Git Bash",
+        "example": "found",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "created",
+        "description": "from the content stored in the index.",
+        "platform": "Git Bash",
+        "example": "created",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "hold",
+        "description": "the various unmerged version of a file when a merge is in progress.",
+        "platform": "Git Bash",
+        "example": "hold",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "and",
+        "description": "hooks are not copied using git clone, it is generally safe to clone remote repositories with untrusted content,",
+        "platform": "Git Bash",
+        "example": "and",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "inspect",
+        "description": "them with git log, and so on.",
+        "platform": "Git Bash",
+        "example": "inspect",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "command.",
+        "description": "See the entry for safe.directory in git-config[1]. While this can help protect you in a multi-user",
+        "platform": "Git Bash",
+        "example": "command.",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "extract",
+        "description": "a zip file or tarball from an untrusted source). In such cases, you’d need to \"sanitize\" the untrusted",
+        "platform": "Git Bash",
+        "example": "extract",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "copy.",
+        "description": "Git does restrict the set of options and hooks that will be run by upload-pack, which handles the server side",
+        "platform": "Git Bash",
+        "example": "copy.",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "some",
+        "description": "risk. The safest thing is to serve the repository as an unprivileged user (either via git-daemon|[1], ssh, or using",
+        "platform": "Git Bash",
+        "example": "some",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "other",
+        "description": "tools to change user ids). See the discussion in the SECURITY section of git-upload-pack[1].",
+        "platform": "Git Bash",
+        "example": "other",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "FURTHER",
+        "description": "DOCUMENTATION",
+        "platform": "Git Bash",
+        "example": "FURTHER",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "necessary",
+        "description": "for a first-time user.",
+        "platform": "Git Bash",
+        "example": "necessary",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "specific",
+        "description": "parts of the project.",
+        "platform": "Git Bash",
+        "example": "specific",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    },
+    {
+        "command": "done.",
+        "description": "You do not have to be subscribed to the list to send a message there. See the list archive at",
+        "platform": "Git Bash",
+        "example": "done.",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-bash-commands-official.pdf"
+    }
+]

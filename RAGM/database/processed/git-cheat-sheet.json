@@ -1,0 +1,542 @@
+[
+    {
+        "command": "git",
+        "description": "clone <url>",
+        "platform": "Git Bash",
+        "example": "git",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-cheat-sheet.pdf"
+    },
+    {
+        "command": "git",
+        "description": "mv <old> <new>",
+        "platform": "Git Bash",
+        "example": "git",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-cheat-sheet.pdf"
+    },
+    {
+        "command": "git",
+        "description": "rm --cached <file>",
+        "platform": "Git Bash",
+        "example": "git",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-cheat-sheet.pdf"
+    },
+    {
+        "command": "git",
+        "description": "reset <file>",
+        "platform": "Git Bash",
+        "example": "git",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-cheat-sheet.pdf"
+    },
+    {
+        "command": "git",
+        "description": "commit -m 'message'",
+        "platform": "Git Bash",
+        "example": "git",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-cheat-sheet.pdf"
+    },
+    {
+        "command": "git",
+        "description": "commit -am 'message'",
+        "platform": "Git Bash",
+        "example": "git",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-cheat-sheet.pdf"
+    },
+    {
+        "command": "git",
+        "description": "switch <name>",
+        "platform": "Git Bash",
+        "example": "git",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-cheat-sheet.pdf"
+    },
+    {
+        "command": "git",
+        "description": "checkout <name>",
+        "platform": "Git Bash",
+        "example": "git",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-cheat-sheet.pdf"
+    },
+    {
+        "command": "git",
+        "description": "switch -c <name>",
+        "platform": "Git Bash",
+        "example": "git",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-cheat-sheet.pdf"
+    },
+    {
+        "command": "git",
+        "description": "checkout -b <name>",
+        "platform": "Git Bash",
+        "example": "git",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-cheat-sheet.pdf"
+    },
+    {
+        "command": "git",
+        "description": "branch --sort=-committerdate",
+        "platform": "Git Bash",
+        "example": "git",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-cheat-sheet.pdf"
+    },
+    {
+        "command": "git",
+        "description": "branch -d <name>",
+        "platform": "Git Bash",
+        "example": "git",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-cheat-sheet.pdf"
+    },
+    {
+        "command": "git",
+        "description": "branch -D <name>",
+        "platform": "Git Bash",
+        "example": "git",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-cheat-sheet.pdf"
+    },
+    {
+        "command": "git",
+        "description": "diff --staged",
+        "platform": "Git Bash",
+        "example": "git",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-cheat-sheet.pdf"
+    },
+    {
+        "command": "git",
+        "description": "show <commit>",
+        "platform": "Git Bash",
+        "example": "git",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-cheat-sheet.pdf"
+    },
+    {
+        "command": "git",
+        "description": "diff <commit> <commit>",
+        "platform": "Git Bash",
+        "example": "git",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-cheat-sheet.pdf"
+    },
+    {
+        "command": "git",
+        "description": "diff <commit> <file>",
+        "platform": "Git Bash",
+        "example": "git",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-cheat-sheet.pdf"
+    },
+    {
+        "command": "git",
+        "description": "diff <commit> --stat",
+        "platform": "Git Bash",
+        "example": "git",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-cheat-sheet.pdf"
+    },
+    {
+        "command": "git",
+        "description": "show <commit> --stat",
+        "platform": "Git Bash",
+        "example": "git",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-cheat-sheet.pdf"
+    },
+    {
+        "command": "git",
+        "description": "restore <file>",
+        "platform": "Git Bash",
+        "example": "git",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-cheat-sheet.pdf"
+    },
+    {
+        "command": "git",
+        "description": "checkout <file>",
+        "platform": "Git Bash",
+        "example": "git",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-cheat-sheet.pdf"
+    },
+    {
+        "command": "git",
+        "description": "restore --staged --worktree <file>",
+        "platform": "Git Bash",
+        "example": "git",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-cheat-sheet.pdf"
+    },
+    {
+        "command": "git",
+        "description": "checkout HEAD <file>",
+        "platform": "Git Bash",
+        "example": "git",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-cheat-sheet.pdf"
+    },
+    {
+        "command": "git",
+        "description": "reset --hard",
+        "platform": "Git Bash",
+        "example": "git",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-cheat-sheet.pdf"
+    },
+    {
+        "command": "working",
+        "description": "directory the same):",
+        "platform": "Git Bash",
+        "example": "working",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-cheat-sheet.pdf"
+    },
+    {
+        "command": "git",
+        "description": "reset HEAD^",
+        "platform": "Git Bash",
+        "example": "git",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-cheat-sheet.pdf"
+    },
+    {
+        "command": "git",
+        "description": "rebase -i HEAD~6",
+        "platform": "Git Bash",
+        "example": "git",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-cheat-sheet.pdf"
+    },
+    {
+        "command": "want",
+        "description": "to combine with the previous one",
+        "platform": "Git Bash",
+        "example": "want",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-cheat-sheet.pdf"
+    },
+    {
+        "command": "git",
+        "description": "reflog BRANCHNAME",
+        "platform": "Git Bash",
+        "example": "git",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-cheat-sheet.pdf"
+    },
+    {
+        "command": "git",
+        "description": "reset --hard <commit>",
+        "platform": "Git Bash",
+        "example": "git",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-cheat-sheet.pdf"
+    },
+    {
+        "command": "git",
+        "description": "commit --amend",
+        "platform": "Git Bash",
+        "example": "git",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-cheat-sheet.pdf"
+    },
+    {
+        "command": "git",
+        "description": "log --graph main",
+        "platform": "Git Bash",
+        "example": "git",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-cheat-sheet.pdf"
+    },
+    {
+        "command": "git",
+        "description": "log --oneline",
+        "platform": "Git Bash",
+        "example": "git",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-cheat-sheet.pdf"
+    },
+    {
+        "command": "before",
+        "description": "it was renamed:",
+        "platform": "Git Bash",
+        "example": "before",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-cheat-sheet.pdf"
+    },
+    {
+        "command": "git",
+        "description": "log --follow <file>",
+        "platform": "Git Bash",
+        "example": "git",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-cheat-sheet.pdf"
+    },
+    {
+        "command": "git",
+        "description": "log -G banana",
+        "platform": "Git Bash",
+        "example": "git",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-cheat-sheet.pdf"
+    },
+    {
+        "command": "git",
+        "description": "blame <file>",
+        "platform": "Git Bash",
+        "example": "git",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-cheat-sheet.pdf"
+    },
+    {
+        "command": "git",
+        "description": "switch banana",
+        "platform": "Git Bash",
+        "example": "git",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-cheat-sheet.pdf"
+    },
+    {
+        "command": "git",
+        "description": "rebase main",
+        "platform": "Git Bash",
+        "example": "git",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-cheat-sheet.pdf"
+    },
+    {
+        "command": "git",
+        "description": "switch main",
+        "platform": "Git Bash",
+        "example": "git",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-cheat-sheet.pdf"
+    },
+    {
+        "command": "git",
+        "description": "merge banana",
+        "platform": "Git Bash",
+        "example": "git",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-cheat-sheet.pdf"
+    },
+    {
+        "command": "git",
+        "description": "switch main",
+        "platform": "Git Bash",
+        "example": "git",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-cheat-sheet.pdf"
+    },
+    {
+        "command": "git",
+        "description": "merge --squash banana",
+        "platform": "Git Bash",
+        "example": "git",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-cheat-sheet.pdf"
+    },
+    {
+        "command": "git",
+        "description": "switch main",
+        "platform": "Git Bash",
+        "example": "git",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-cheat-sheet.pdf"
+    },
+    {
+        "command": "git",
+        "description": "merge banana",
+        "platform": "Git Bash",
+        "example": "git",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-cheat-sheet.pdf"
+    },
+    {
+        "command": "git",
+        "description": "cherry-pick <commit>",
+        "platform": "Git Bash",
+        "example": "git",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-cheat-sheet.pdf"
+    },
+    {
+        "command": "git",
+        "description": "checkout <commit> <file>",
+        "platform": "Git Bash",
+        "example": "git",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-cheat-sheet.pdf"
+    },
+    {
+        "command": "git",
+        "description": "restore <file> --source <commit>",
+        "platform": "Git Bash",
+        "example": "git",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-cheat-sheet.pdf"
+    },
+    {
+        "command": "git",
+        "description": "remote add <name> <url>",
+        "platform": "Git Bash",
+        "example": "git",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-cheat-sheet.pdf"
+    },
+    {
+        "command": "branch",
+        "description": "to the remote",
+        "platform": "Git Bash",
+        "example": "branch",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-cheat-sheet.pdf"
+    },
+    {
+        "command": "git",
+        "description": "push origin main",
+        "platform": "Git Bash",
+        "example": "git",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-cheat-sheet.pdf"
+    },
+    {
+        "command": "git",
+        "description": "push -u origin <name>",
+        "platform": "Git Bash",
+        "example": "git",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-cheat-sheet.pdf"
+    },
+    {
+        "command": "git",
+        "description": "push --force-with-lease",
+        "platform": "Git Bash",
+        "example": "git",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-cheat-sheet.pdf"
+    },
+    {
+        "command": "git",
+        "description": "push --tags",
+        "platform": "Git Bash",
+        "example": "git",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-cheat-sheet.pdf"
+    },
+    {
+        "command": "git",
+        "description": "fetch origin main",
+        "platform": "Git Bash",
+        "example": "git",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-cheat-sheet.pdf"
+    },
+    {
+        "command": "git",
+        "description": "pull --rebase",
+        "platform": "Git Bash",
+        "example": "git",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-cheat-sheet.pdf"
+    },
+    {
+        "command": "git",
+        "description": "pull origin main",
+        "platform": "Git Bash",
+        "example": "git",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-cheat-sheet.pdf"
+    },
+    {
+        "command": "git",
+        "description": "config user.name 'Your Name'",
+        "platform": "Git Bash",
+        "example": "git",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-cheat-sheet.pdf"
+    },
+    {
+        "command": "git",
+        "description": "config --global ...",
+        "platform": "Git Bash",
+        "example": "git",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-cheat-sheet.pdf"
+    },
+    {
+        "command": "git",
+        "description": "config alias.st status",
+        "platform": "Git Bash",
+        "example": "git",
+        "flags": [],
+        "category": "git_bash",
+        "source_file": "git-cheat-sheet.pdf"
+    }
+]

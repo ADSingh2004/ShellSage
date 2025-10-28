@@ -1,0 +1,1811 @@
+[
+    {
+        "command": "ADDUSERS",
+        "description": "Add or list users to/from a CSV file",
+        "platform": "CMD",
+        "example": "ADDUSERS",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "ARP",
+        "description": "Address Resolution Protocol",
+        "platform": "CMD",
+        "example": "ARP",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "ASSOC.",
+        "description": "Change file extension associations +",
+        "platform": "CMD",
+        "example": "ASSOC.",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "ATTRIB",
+        "description": "Change file attributes",
+        "platform": "CMD",
+        "example": "ATTRIB",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "AUDITPOL",
+        "description": "Manage audit policies",
+        "platform": "CMD",
+        "example": "AUDITPOL",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "BCDBOOT",
+        "description": "Create or repair a system partition",
+        "platform": "CMD",
+        "example": "BCDBOOT",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "BCDEDIT",
+        "description": "Manage Boot Configuration Data",
+        "platform": "CMD",
+        "example": "BCDEDIT",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "BITSADMIN",
+        "description": "Background Intelligent Transfer Service",
+        "platform": "CMD",
+        "example": "BITSADMIN",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "BOOTREC.",
+        "description": "Repair or replace a partition boot sector",
+        "platform": "CMD",
+        "example": "BOOTREC.",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "BREAK",
+        "description": "Do nothing, successfully +",
+        "platform": "CMD",
+        "example": "BREAK",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "CACLS",
+        "description": "Change file permissions",
+        "platform": "CMD",
+        "example": "CACLS",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "CALL",
+        "description": "Call one batch program from another +",
+        "platform": "CMD",
+        "example": "CALL",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "CERTREQ",
+        "description": "Request certificate from a certification authority",
+        "platform": "CMD",
+        "example": "CERTREQ",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "CERTUTIL",
+        "description": "Manage certification authority (CA) files and services",
+        "platform": "CMD",
+        "example": "CERTUTIL",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "CHANGE",
+        "description": "Change Terminal Server Session properties",
+        "platform": "CMD",
+        "example": "CHANGE",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "CHANGEPK",
+        "description": "Upgrade device Edition/Product Key",
+        "platform": "CMD",
+        "example": "CHANGEPK",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "CHCP",
+        "description": "Change the active console Code Page",
+        "platform": "CMD",
+        "example": "CHCP",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "CHKDSK",
+        "description": "Check Disk - check and repair disk problems",
+        "platform": "CMD",
+        "example": "CHKDSK",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "CHKNTFS",
+        "description": "Check the NTFS file system",
+        "platform": "CMD",
+        "example": "CHKNTFS",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "CHOICE",
+        "description": "Accept keyboard input to a batch file",
+        "platform": "CMD",
+        "example": "CHOICE",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "CIPHER",
+        "description": "Encrypt or Decrypt files/folders, overwrite data.",
+        "platform": "CMD",
+        "example": "CIPHER",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "CLIP",
+        "description": "Copy STDIN to the Windows clipboard",
+        "platform": "CMD",
+        "example": "CLIP",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "CLS",
+        "description": "Clear the screen +",
+        "platform": "CMD",
+        "example": "CLS",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "COMP",
+        "description": "Compare the contents of two files or sets of files",
+        "platform": "CMD",
+        "example": "COMP",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "COMPACT",
+        "description": "Compress files or folders on an NTFS partition",
+        "platform": "CMD",
+        "example": "COMPACT",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "CON",
+        "description": "Console input",
+        "platform": "CMD",
+        "example": "CON",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "CONVERT",
+        "description": "Convert a FAT drive to NTFS",
+        "platform": "CMD",
+        "example": "CONVERT",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "COPY",
+        "description": "Copy one or more files to another location +",
+        "platform": "CMD",
+        "example": "COPY",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "CSVDE",
+        "description": "Import or Export Active Directory data",
+        "platform": "CMD",
+        "example": "CSVDE",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "CURL",
+        "description": "Transfer data from or to a server",
+        "platform": "CMD",
+        "example": "CURL",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "DATE",
+        "description": "Display or set the date +",
+        "platform": "CMD",
+        "example": "DATE",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "DEFRAG",
+        "description": "Defragment hard drive",
+        "platform": "CMD",
+        "example": "DEFRAG",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "DEL",
+        "description": "Delete one or more files +",
+        "platform": "CMD",
+        "example": "DEL",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "DELPROF",
+        "description": "Delete user profiles",
+        "platform": "CMD",
+        "example": "DELPROF",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "DELTREE",
+        "description": "Delete a folder and all subfolders",
+        "platform": "CMD",
+        "example": "DELTREE",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "DIR",
+        "description": "Display a list of files and folders +",
+        "platform": "CMD",
+        "example": "DIR",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "DIRQUOTA",
+        "description": "File Server Resource Manager Disk quotas",
+        "platform": "CMD",
+        "example": "DIRQUOTA",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "DISKPART",
+        "description": "Disk Administration",
+        "platform": "CMD",
+        "example": "DISKPART",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "DISKSHADOW",
+        "description": "Volume Shadow Copy Service",
+        "platform": "CMD",
+        "example": "DISKSHADOW",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "DISM",
+        "description": "Deployment Image Servicing and Management",
+        "platform": "CMD",
+        "example": "DISM",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "DOSKEY",
+        "description": "Edit command line, recall commands, and create macros",
+        "platform": "CMD",
+        "example": "DOSKEY",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "DU",
+        "description": "Display directory sizes/usage",
+        "platform": "CMD",
+        "example": "DU",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "ECHO",
+        "description": "Display message on screen *",
+        "platform": "CMD",
+        "example": "ECHO",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "ENDLOCAL",
+        "description": "End localisation of the environment in a batch file +",
+        "platform": "CMD",
+        "example": "ENDLOCAL",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "ERASE",
+        "description": "Delete one or more files +",
+        "platform": "CMD",
+        "example": "ERASE",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "ESENTUTL",
+        "description": "Extensible Storage Engine utilities",
+        "platform": "CMD",
+        "example": "ESENTUTL",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "EVENTCREATE",
+        "description": "Add a message to the Windows event log",
+        "platform": "CMD",
+        "example": "EVENTCREATE",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "EXIT",
+        "description": "Quit the current script/routine and set an errorlevel +",
+        "platform": "CMD",
+        "example": "EXIT",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "EXPAND",
+        "description": "Uncompress CAB files",
+        "platform": "CMD",
+        "example": "EXPAND",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "EXPLORER",
+        "description": "Open Windows Explorer",
+        "platform": "CMD",
+        "example": "EXPLORER",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "EXTRACT",
+        "description": "Uncompress CAB files",
+        "platform": "CMD",
+        "example": "EXTRACT",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "FC",
+        "description": "Compare two files",
+        "platform": "CMD",
+        "example": "FC",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "FIND",
+        "description": "Search for a text string in a file",
+        "platform": "CMD",
+        "example": "FIND",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "FINDSTR",
+        "description": "Search for strings in files",
+        "platform": "CMD",
+        "example": "FINDSTR",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "FLTMC",
+        "description": "Manage MiniFilter drivers",
+        "platform": "CMD",
+        "example": "FLTMC",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "FONDUE",
+        "description": "Features on Demand User Experience Tool",
+        "platform": "CMD",
+        "example": "FONDUE",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "FOR",
+        "description": "/F Loop command: against a set of files +",
+        "platform": "CMD",
+        "example": "FOR",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "FOR",
+        "description": "/F Loop command: against the results of another command +",
+        "platform": "CMD",
+        "example": "FOR",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "FOR",
+        "description": "Loop command: all options Files, Directory, List +",
+        "platform": "CMD",
+        "example": "FOR",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "FORFILES",
+        "description": "Batch process multiple files",
+        "platform": "CMD",
+        "example": "FORFILES",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "FORMAT",
+        "description": "Format a disk",
+        "platform": "CMD",
+        "example": "FORMAT",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "FREEDISK",
+        "description": "Check free disk space",
+        "platform": "CMD",
+        "example": "FREEDISK",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "FSUTIL",
+        "description": "File and Volume utilities",
+        "platform": "CMD",
+        "example": "FSUTIL",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "FTP",
+        "description": "File Transfer Protocol",
+        "platform": "CMD",
+        "example": "FTP",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "FTYPE",
+        "description": "File extension file type associations +",
+        "platform": "CMD",
+        "example": "FTYPE",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "GETMAC.",
+        "description": "Display the Media Access Control (MAC) address",
+        "platform": "CMD",
+        "example": "GETMAC.",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "GOTO",
+        "description": "Direct a batch program to jump to a labelled line +",
+        "platform": "CMD",
+        "example": "GOTO",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "GPRESULT",
+        "description": "Display Resultant Set of Policy information",
+        "platform": "CMD",
+        "example": "GPRESULT",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "GPUPDATE",
+        "description": "Update Group Policy settings",
+        "platform": "CMD",
+        "example": "GPUPDATE",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "HELP.",
+        "description": "Online Help",
+        "platform": "CMD",
+        "example": "HELP.",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "IEXPRESS",
+        "description": "Create a self extracting ZIP file archive",
+        "platform": "CMD",
+        "example": "IEXPRESS",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "IF",
+        "description": "Conditionally perform a command +",
+        "platform": "CMD",
+        "example": "IF",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "IFMEMBER",
+        "description": "Is the current user a member of a group",
+        "platform": "CMD",
+        "example": "IFMEMBER",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "IPCONFIG",
+        "description": "Configure IP",
+        "platform": "CMD",
+        "example": "IPCONFIG",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "INUSE",
+        "description": "Replace files that are in use by the OS",
+        "platform": "CMD",
+        "example": "INUSE",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "KLIST",
+        "description": "List cached Kerberos tickets",
+        "platform": "CMD",
+        "example": "KLIST",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "LABEL",
+        "description": "Edit a disk label",
+        "platform": "CMD",
+        "example": "LABEL",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "LGPO",
+        "description": "Local Group Policy Object utility",
+        "platform": "CMD",
+        "example": "LGPO",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "LODCTR",
+        "description": "Load PerfMon performance counters",
+        "platform": "CMD",
+        "example": "LODCTR",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "LOGMAN",
+        "description": "Manage Performance Monitor logs",
+        "platform": "CMD",
+        "example": "LOGMAN",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "LOGOFF",
+        "description": "Log a user off",
+        "platform": "CMD",
+        "example": "LOGOFF",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "MAKECAB",
+        "description": "Create .CAB files",
+        "platform": "CMD",
+        "example": "MAKECAB",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "MBR2GPT",
+        "description": "Convert a disk partition from Master Boot Record to a GPT",
+        "platform": "CMD",
+        "example": "MBR2GPT",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "MD",
+        "description": "Create a new Directory +",
+        "platform": "CMD",
+        "example": "MD",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "MKLINK",
+        "description": "Create a symbolic link (linkd) +",
+        "platform": "CMD",
+        "example": "MKLINK",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "MODE",
+        "description": "Configure a system device COM/LPT/CON",
+        "platform": "CMD",
+        "example": "MODE",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "MORE",
+        "description": "Display output, one screen at a time",
+        "platform": "CMD",
+        "example": "MORE",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "MOUNTVOL",
+        "description": "Manage a volume mount point",
+        "platform": "CMD",
+        "example": "MOUNTVOL",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "MOVE",
+        "description": "Move files from one folder to another +",
+        "platform": "CMD",
+        "example": "MOVE",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "MSG",
+        "description": "Send a message",
+        "platform": "CMD",
+        "example": "MSG",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "MSIEXEC",
+        "description": "Microsoft Windows Installer",
+        "platform": "CMD",
+        "example": "MSIEXEC",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "MSINFO32",
+        "description": "System Information",
+        "platform": "CMD",
+        "example": "MSINFO32",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "MSTSC",
+        "description": "Terminal Server Connection/Remote Desktop Protocol(RDP)",
+        "platform": "CMD",
+        "example": "MSTSC",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "NET",
+        "description": "Manage network resources",
+        "platform": "CMD",
+        "example": "NET",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "NETDOM",
+        "description": "Domain Manager",
+        "platform": "CMD",
+        "example": "NETDOM",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "NETSH",
+        "description": "Configure Network Interfaces, Firewall & Remote access",
+        "platform": "CMD",
+        "example": "NETSH",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "NBTSTAT",
+        "description": "Display networking statistics (NetBIOS over TCP/IP)",
+        "platform": "CMD",
+        "example": "NBTSTAT",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "NETSTAT",
+        "description": "Display networking statistics (TCP/IP)",
+        "platform": "CMD",
+        "example": "NETSTAT",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "NLSINFO.",
+        "description": "Display locale information (reskit)",
+        "platform": "CMD",
+        "example": "NLSINFO.",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "NLTEST",
+        "description": "Network Location Test (AD)",
+        "platform": "CMD",
+        "example": "NLTEST",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "NMBIND",
+        "description": "Manage Hyper-V network bindings",
+        "platform": "CMD",
+        "example": "NMBIND",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "NSLOOKUP",
+        "description": "Name server lookup.",
+        "platform": "CMD",
+        "example": "NSLOOKUP",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "NTBACKUP",
+        "description": "Windows Backup folders to tape",
+        "platform": "CMD",
+        "example": "NTBACKUP",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "NTRIGHTS",
+        "description": "Edit user account rights",
+        "platform": "CMD",
+        "example": "NTRIGHTS",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "NVSPBIND",
+        "description": "Modify network bindings",
+        "platform": "CMD",
+        "example": "NVSPBIND",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "OPENFILES",
+        "description": "Query or display open files",
+        "platform": "CMD",
+        "example": "OPENFILES",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "PATH",
+        "description": "Display or set a search path for executable files +",
+        "platform": "CMD",
+        "example": "PATH",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "PATHPING",
+        "description": "Trace route plus network latency and packet loss",
+        "platform": "CMD",
+        "example": "PATHPING",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "PAUSE",
+        "description": "Suspend processing of a batch file +",
+        "platform": "CMD",
+        "example": "PAUSE",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "PING",
+        "description": "Test a network connection",
+        "platform": "CMD",
+        "example": "PING",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "PKTMON",
+        "description": "Monitor internal packet propagation and packet drop reports",
+        "platform": "CMD",
+        "example": "PKTMON",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "PNPUTIL",
+        "description": "Plug and Play Utility",
+        "platform": "CMD",
+        "example": "PNPUTIL",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "POPD",
+        "description": "Return to a previous directory saved by PUSHD +",
+        "platform": "CMD",
+        "example": "POPD",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "PORTQRY",
+        "description": "Display the status of ports and services",
+        "platform": "CMD",
+        "example": "PORTQRY",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "POWERCFG",
+        "description": "Configure power settings",
+        "platform": "CMD",
+        "example": "POWERCFG",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "PRINT",
+        "description": "Print a text file",
+        "platform": "CMD",
+        "example": "PRINT",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "PRINTBRM",
+        "description": "Print queue Backup/Recovery",
+        "platform": "CMD",
+        "example": "PRINTBRM",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "PRNCNFG",
+        "description": "Configure a printer",
+        "platform": "CMD",
+        "example": "PRNCNFG",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "PRNDRVR",
+        "description": "Add, delete or list print drivers.",
+        "platform": "CMD",
+        "example": "PRNDRVR",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "PRNJOBS",
+        "description": "Pause, resume, cancel, or list print jobs.",
+        "platform": "CMD",
+        "example": "PRNJOBS",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "PRNMNGR",
+        "description": "Add, delete, or list printer connections.",
+        "platform": "CMD",
+        "example": "PRNMNGR",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "PRNPORT",
+        "description": "Manage Printer Ports, change port configuration.",
+        "platform": "CMD",
+        "example": "PRNPORT",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "PRNQCTL",
+        "description": "Manage Print Queues, print a test page.",
+        "platform": "CMD",
+        "example": "PRNQCTL",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "PROMPT",
+        "description": "Change the command prompt +",
+        "platform": "CMD",
+        "example": "PROMPT",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "PUSHD",
+        "description": "Save and then change the current directory +",
+        "platform": "CMD",
+        "example": "PUSHD",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "QPROCESS",
+        "description": "Query Process Display processes",
+        "platform": "CMD",
+        "example": "QPROCESS",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "QUSER",
+        "description": "Query User Display user sessions (TS/Remote Desktop)",
+        "platform": "CMD",
+        "example": "QUSER",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "RASDIAL",
+        "description": "Manage RAS connections",
+        "platform": "CMD",
+        "example": "RASDIAL",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "RD",
+        "description": "Delete a Directory +",
+        "platform": "CMD",
+        "example": "RD",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "RECOVER",
+        "description": "Recover a damaged file from a defective disk",
+        "platform": "CMD",
+        "example": "RECOVER",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "REG",
+        "description": "Registry: Read, Set, Export, Delete keys and values",
+        "platform": "CMD",
+        "example": "REG",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "REGEDIT",
+        "description": "Import or export registry settings",
+        "platform": "CMD",
+        "example": "REGEDIT",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "REGSVR32",
+        "description": "Register or unregister a DLL",
+        "platform": "CMD",
+        "example": "REGSVR32",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "REGINI",
+        "description": "Change Registry Permissions",
+        "platform": "CMD",
+        "example": "REGINI",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "REM",
+        "description": "Record comments (remarks) in a batch file +",
+        "platform": "CMD",
+        "example": "REM",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "REN",
+        "description": "Rename a file or files +",
+        "platform": "CMD",
+        "example": "REN",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "REPLACE",
+        "description": "Replace or update one file with another",
+        "platform": "CMD",
+        "example": "REPLACE",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "RMDIR",
+        "description": "Delete a Directory +",
+        "platform": "CMD",
+        "example": "RMDIR",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "ROBOCOPY",
+        "description": "Robust File and Folder Copy",
+        "platform": "CMD",
+        "example": "ROBOCOPY",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "ROUTE",
+        "description": "Manipulate network routing tables",
+        "platform": "CMD",
+        "example": "ROUTE",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "RUN",
+        "description": "Start | RUN commands",
+        "platform": "CMD",
+        "example": "RUN",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "RUNAS",
+        "description": "Execute a program under a different user account",
+        "platform": "CMD",
+        "example": "RUNAS",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "RUNDLL32",
+        "description": "Run a DLL command (add/remove print connections)",
+        "platform": "CMD",
+        "example": "RUNDLL32",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "SET",
+        "description": "Display, set, or remove session environment variables +",
+        "platform": "CMD",
+        "example": "SET",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "SETLOCAL",
+        "description": "Control the visibility of environment variables +",
+        "platform": "CMD",
+        "example": "SETLOCAL",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "SETX",
+        "description": "Set environment variables",
+        "platform": "CMD",
+        "example": "SETX",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "SFC",
+        "description": "System File Checker",
+        "platform": "CMD",
+        "example": "SFC",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "SHARE",
+        "description": "List or edit a file share or print share",
+        "platform": "CMD",
+        "example": "SHARE",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "SHIFT",
+        "description": "Shift the position of batch file parameters +",
+        "platform": "CMD",
+        "example": "SHIFT",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "SHORTCUT",
+        "description": "Create a windows shortcut (.LNK file)",
+        "platform": "CMD",
+        "example": "SHORTCUT",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "SHUTDOWN",
+        "description": "Shutdown the computer",
+        "platform": "CMD",
+        "example": "SHUTDOWN",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "SIGCHECK",
+        "description": "Display file version no. VirusTotal status & timestamp",
+        "platform": "CMD",
+        "example": "SIGCHECK",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "SLMGR",
+        "description": "Software Licensing Management",
+        "platform": "CMD",
+        "example": "SLMGR",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "SSH",
+        "description": "OpenSSH remote login client",
+        "platform": "CMD",
+        "example": "SSH",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "START",
+        "description": "Start a program, command or batch file +",
+        "platform": "CMD",
+        "example": "START",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "STRINGS",
+        "description": "Search for ANSI and UNICODE strings in binary files",
+        "platform": "CMD",
+        "example": "STRINGS",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "SUBINACL",
+        "description": "Edit file and folder Permissions, Ownership and Domain",
+        "platform": "CMD",
+        "example": "SUBINACL",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "SUBST",
+        "description": "Associate a path with a drive letter",
+        "platform": "CMD",
+        "example": "SUBST",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "SXSTRACE",
+        "description": "Diagnose side-by-side problems",
+        "platform": "CMD",
+        "example": "SXSTRACE",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "SYSMON",
+        "description": "Monitor and log system activity to the Windows event log",
+        "platform": "CMD",
+        "example": "SYSMON",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "SYSTEMINFO",
+        "description": "List system configuration",
+        "platform": "CMD",
+        "example": "SYSTEMINFO",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "TAKEOWN",
+        "description": "Take ownership of a file",
+        "platform": "CMD",
+        "example": "TAKEOWN",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "TAR",
+        "description": "Store, list or extract files in an archive",
+        "platform": "CMD",
+        "example": "TAR",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "TASKLIST",
+        "description": "List running applications and services",
+        "platform": "CMD",
+        "example": "TASKLIST",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "TASKKILL",
+        "description": "End a running process",
+        "platform": "CMD",
+        "example": "TASKKILL",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "TELNET",
+        "description": "Communicate with another host using the TELNET protocol",
+        "platform": "CMD",
+        "example": "TELNET",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "TIME",
+        "description": "Display or set the system time +",
+        "platform": "CMD",
+        "example": "TIME",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "TIMEOUT",
+        "description": "Delay processing of a batch file/command",
+        "platform": "CMD",
+        "example": "TIMEOUT",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "TLIST",
+        "description": "Task list with full path",
+        "platform": "CMD",
+        "example": "TLIST",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "TOUCH",
+        "description": "Change file timestamps",
+        "platform": "CMD",
+        "example": "TOUCH",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "TRACERT",
+        "description": "Trace route to a remote host",
+        "platform": "CMD",
+        "example": "TRACERT",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "TREE",
+        "description": "Graphical display of folder structure",
+        "platform": "CMD",
+        "example": "TREE",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "TSDISCON",
+        "description": "Disconnect a Remote Desktop Session",
+        "platform": "CMD",
+        "example": "TSDISCON",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "TSKILL",
+        "description": "End a running process",
+        "platform": "CMD",
+        "example": "TSKILL",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "TYPE",
+        "description": "Display the contents of a text file +",
+        "platform": "CMD",
+        "example": "TYPE",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "TZUTIL",
+        "description": "Time Zone Utility",
+        "platform": "CMD",
+        "example": "TZUTIL",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "VBC",
+        "description": "Visual Basic compiler",
+        "platform": "CMD",
+        "example": "VBC",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "VER",
+        "description": "Display version information +",
+        "platform": "CMD",
+        "example": "VER",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "VERIFY",
+        "description": "Verify that files have been saved +",
+        "platform": "CMD",
+        "example": "VERIFY",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "VOL",
+        "description": "Display a disk label +",
+        "platform": "CMD",
+        "example": "VOL",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "VSSADMIN",
+        "description": "Display volume shadow copy backups + writers/providers",
+        "platform": "CMD",
+        "example": "VSSADMIN",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "W32TM",
+        "description": "Time Service",
+        "platform": "CMD",
+        "example": "W32TM",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "WAITFOR",
+        "description": "Wait for or send a signal",
+        "platform": "CMD",
+        "example": "WAITFOR",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "WBADMIN",
+        "description": "Windows Backup Admin",
+        "platform": "CMD",
+        "example": "WBADMIN",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "WECUTIL",
+        "description": "Windows Event Collector Utility",
+        "platform": "CMD",
+        "example": "WECUTIL",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "WEVTUTIL",
+        "description": "Clear event logs, enable/disable/query logs",
+        "platform": "CMD",
+        "example": "WEVTUTIL",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "WHERE",
+        "description": "Locate and display files in a directory tree",
+        "platform": "CMD",
+        "example": "WHERE",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "WHOIS",
+        "description": "Lookup the registration record for a domain",
+        "platform": "CMD",
+        "example": "WHOIS",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "WINDIFF",
+        "description": "Compare the contents of two files or sets of files",
+        "platform": "CMD",
+        "example": "WINDIFF",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "WINGET",
+        "description": "Windows Package Manager (coming May 2021)",
+        "platform": "CMD",
+        "example": "WINGET",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "WINMGMT",
+        "description": "Manage the WMI service/WMI repository",
+        "platform": "CMD",
+        "example": "WINMGMT",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "WINRM",
+        "description": "Windows Remote Management",
+        "platform": "CMD",
+        "example": "WINRM",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "WINRS",
+        "description": "Windows Remote Shell",
+        "platform": "CMD",
+        "example": "WINRS",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "WMIC",
+        "description": "WMI Commands",
+        "platform": "CMD",
+        "example": "WMIC",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "WPEUTIL",
+        "description": "Run Preinstallation Environment (WinPE) commands",
+        "platform": "CMD",
+        "example": "WPEUTIL",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "WPR",
+        "description": "Windows Performance Recorder",
+        "platform": "CMD",
+        "example": "WPR",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "WT",
+        "description": "Windows Terminal",
+        "platform": "CMD",
+        "example": "WT",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "WUSA",
+        "description": "Windows Update Standalone Installer",
+        "platform": "CMD",
+        "example": "WUSA",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "WUAUCLT",
+        "description": "Windows Update",
+        "platform": "CMD",
+        "example": "WUAUCLT",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "XCACLS",
+        "description": "Change file and folder permissions",
+        "platform": "CMD",
+        "example": "XCACLS",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    },
+    {
+        "command": "XCOPY",
+        "description": "Copy files and folders",
+        "platform": "CMD",
+        "example": "XCOPY",
+        "flags": [],
+        "category": "cmd",
+        "source_file": "cmd-commands-a-z.pdf"
+    }
+]
