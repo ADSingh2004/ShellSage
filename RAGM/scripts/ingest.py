@@ -14,8 +14,8 @@ from sentence_transformers import SentenceTransformer
 
 
 def load_processed_data():
-    """Load processed command data from all_commands.json."""
-    data_path = Path(__file__).parent.parent / "database" / "processed" / "all_commands.json"
+    """Load processed command data from all_commands_cleanerr.json."""
+    data_path = Path(__file__).parent.parent / "database" / "processed" / "all_commands_cleanerr.json"
     print(f"📂 Loading data from: {data_path}")
     
     if not data_path.exists():
@@ -75,11 +75,12 @@ def build_vector_database(documents, metadatas, ids):
     """Build and persist the vector database using ChromaDB."""
     print("🚀 Building vector database with ChromaDB...")
     
-    # Define the path for the vector database
-    vector_db_path = Path(__file__).parent.parent / "database" / "vector_store"
+    # Define the path for the NEW cleaned vector database
+    vector_db_path = Path(__file__).parent.parent / "database" / "vector_store_cleaned"
     vector_db_path.mkdir(parents=True, exist_ok=True)
     
     print(f"📍 Vector database location: {vector_db_path}")
+    print(f"   (Separate from original vector_store)")
     
     # Initialize ChromaDB client with persistent storage
     client = chromadb.PersistentClient(path=str(vector_db_path))
@@ -94,7 +95,7 @@ def build_vector_database(documents, metadatas, ids):
     # Create a new collection
     collection = client.create_collection(
         name="shellsage_commands",
-        metadata={"description": "Command line commands for Git Bash, CMD, and PowerShell"}
+        metadata={"description": "Cleaned command line commands for Git Bash, CMD, and PowerShell"}
     )
     
     # Add documents to the collection in batches (ChromaDB has limits)

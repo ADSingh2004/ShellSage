@@ -57,7 +57,7 @@ class QueryResponse(BaseModel):
 
 
 # Initialize RAG pipeline
-vector_db_path = Path(__file__).parent.parent.parent / "database" / "vector_store"
+vector_db_path = Path(__file__).parent.parent.parent / "database" / "vector_store_cleaned"
 rag_pipeline = None
 
 @app.on_event("startup")

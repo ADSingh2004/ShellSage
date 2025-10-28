@@ -313,8 +313,8 @@ class RAGEvaluator:
 
 def main():
     """Main evaluation function"""
-    # Initialize RAG pipeline
-    vector_db_path = Path(__file__).parent.parent / "database" / "vector_store"
+    # Initialize RAG pipeline with cleaned vector database
+    vector_db_path = Path(__file__).parent.parent / "database" / "vector_store_cleaned"
     
     print("Initializing RAG Pipeline...")
     pipeline = RAGPipeline(

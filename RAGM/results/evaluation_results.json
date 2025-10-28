@@ -3,9 +3,9 @@
     {
       "query": "how to list files in a directory",
       "category": "file_operations",
-      "retrieval_time": 0.25354838371276855,
-      "generation_time": 12.159375667572021,
-      "total_time": 12.41292405128479,
+      "retrieval_time": 0.3610501289367676,
+      "generation_time": 19.778281688690186,
+      "total_time": 20.139331817626953,
       "num_retrieved": 5,
       "precision_at_1": 1.0,
       "precision_at_3": 1.0,
@@ -29,15 +29,15 @@
         "CMD",
         "CMD"
       ],
-      "answer_length": 560,
+      "answer_length": 712,
       "has_answer": true
     },
     {
       "query": "how to change directory",
       "category": "navigation",
-      "retrieval_time": 0.25966382026672363,
-      "generation_time": 1.5312621593475342,
-      "total_time": 1.7909259796142578,
+      "retrieval_time": 0.2794325351715088,
+      "generation_time": 2.524583339691162,
+      "total_time": 2.804015874862671,
       "num_retrieved": 5,
       "precision_at_1": 0.0,
       "precision_at_3": 0.0,
@@ -48,11 +48,11 @@
       "mrr": 0.0,
       "platform_accuracy": 1.6666666666666667,
       "retrieved_commands": [
-        "change",
-        "change",
-        "change",
-        "command",
-        "disk."
+        "disk.",
+        "subdirectories.",
+        "rmdir",
+        "chdir",
+        "mkdir"
       ],
       "retrieved_platforms": [
         "CMD",
@@ -61,19 +61,19 @@
         "CMD",
         "CMD"
       ],
-      "answer_length": 421,
+      "answer_length": 791,
       "has_answer": true
     },
     {
       "query": "how to copy files",
       "category": "file_operations",
-      "retrieval_time": 0.2348027229309082,
-      "generation_time": 3.460754871368408,
-      "total_time": 3.6955575942993164,
+      "retrieval_time": 0.2432253360748291,
+      "generation_time": 3.376917839050293,
+      "total_time": 3.620143175125122,
       "num_retrieved": 5,
       "precision_at_1": 1.0,
       "precision_at_3": 1.0,
-      "precision_at_5": 0.6,
+      "precision_at_5": 0.8,
       "recall_at_1": 0.5,
       "recall_at_3": 0.5,
       "recall_at_5": 0.5,
@@ -84,7 +84,7 @@
         "robocopy",
         "copying",
         "folders.",
-        "this"
+        "ROBOCOPY"
       ],
       "retrieved_platforms": [
         "CMD",
@@ -93,19 +93,19 @@
         "PowerShell",
         "CMD"
       ],
-      "answer_length": 1412,
+      "answer_length": 1225,
       "has_answer": true
     },
     {
       "query": "how to delete a file",
       "category": "file_operations",
-      "retrieval_time": 0.2189645767211914,
-      "generation_time": 1.6268105506896973,
-      "total_time": 1.8457751274108887,
+      "retrieval_time": 0.24248790740966797,
+      "generation_time": 1.4614765644073486,
+      "total_time": 1.7039644718170166,
       "num_retrieved": 5,
       "precision_at_1": 1.0,
-      "precision_at_3": 0.6666666666666666,
-      "precision_at_5": 0.8,
+      "precision_at_3": 1.0,
+      "precision_at_5": 1.0,
       "recall_at_1": 0.5,
       "recall_at_3": 0.5,
       "recall_at_5": 0.5,
@@ -113,7 +113,7 @@
       "platform_accuracy": 1.6666666666666667,
       "retrieved_commands": [
         "del",
-        "name",
+        "delete",
         "delete",
         "delete",
         "delete"
@@ -125,15 +125,15 @@
         "CMD",
         "CMD"
       ],
-      "answer_length": 463,
+      "answer_length": 259,
       "has_answer": true
     },
     {
       "query": "how to find text in files",
       "category": "search",
-      "retrieval_time": 0.21681976318359375,
-      "generation_time": 4.560724973678589,
-      "total_time": 4.777544736862183,
+      "retrieval_time": 0.24628949165344238,
+      "generation_time": 3.727794885635376,
+      "total_time": 3.9740843772888184,
       "num_retrieved": 5,
       "precision_at_1": 1.0,
       "precision_at_3": 0.6666666666666666,
@@ -147,8 +147,8 @@
         "findstr",
         "FINDSTR",
         "FIND",
-        "file",
-        "findstr"
+        "findstr",
+        "find"
       ],
       "retrieved_platforms": [
         "CMD",
@@ -157,15 +157,15 @@
         "CMD",
         "CMD"
       ],
-      "answer_length": 1079,
+      "answer_length": 1296,
       "has_answer": true
     },
     {
       "query": "how to see running processes",
       "category": "system",
-      "retrieval_time": 0.2872960567474365,
-      "generation_time": 1.474257469177246,
-      "total_time": 1.7615535259246826,
+      "retrieval_time": 0.24600625038146973,
+      "generation_time": 1.5230939388275146,
+      "total_time": 1.7691001892089844,
       "num_retrieved": 5,
       "precision_at_1": 0.0,
       "precision_at_3": 0.0,
@@ -177,9 +177,9 @@
       "platform_accuracy": 1.6666666666666667,
       "retrieved_commands": [
         "their",
-        "and",
-        "and",
         "cmdlets",
+        "processes",
+        "processes",
         "processes"
       ],
       "retrieved_platforms": [
@@ -189,47 +189,47 @@
         "PowerShell",
         "PowerShell"
       ],
-      "answer_length": 400,
+      "answer_length": 329,
       "has_answer": true
     },
     {
       "query": "how to commit changes in git",
       "category": "version_control",
-      "retrieval_time": 0.20992708206176758,
-      "generation_time": 2.5954298973083496,
-      "total_time": 2.805356979370117,
+      "retrieval_time": 0.26205921173095703,
+      "generation_time": 3.1266140937805176,
+      "total_time": 3.3886733055114746,
       "num_retrieved": 5,
-      "precision_at_1": 1.0,
-      "precision_at_3": 1.0,
-      "precision_at_5": 1.0,
-      "recall_at_1": 1.0,
-      "recall_at_3": 1.0,
-      "recall_at_5": 1.0,
-      "mrr": 1.0,
-      "platform_accuracy": 2.5,
+      "precision_at_1": 0.0,
+      "precision_at_3": 0.0,
+      "precision_at_5": 0.0,
+      "recall_at_1": 0.0,
+      "recall_at_3": 0.0,
+      "recall_at_5": 0.0,
+      "mrr": 0.0,
+      "platform_accuracy": 2.0,
       "retrieved_commands": [
-        "git",
-        "git",
-        "git",
-        "git",
-        "git"
+        "commit",
+        "existing",
+        "alternative",
+        "other",
+        "found"
       ],
       "retrieved_platforms": [
-        "Git Bash",
+        "CMD",
         "Git Bash",
         "Git Bash",
         "Git Bash",
         "Git Bash"
       ],
-      "answer_length": 994,
+      "answer_length": 1246,
       "has_answer": true
     },
     {
       "query": "how to create a new directory",
       "category": "file_operations",
-      "retrieval_time": 0.21262407302856445,
-      "generation_time": 1.7186076641082764,
-      "total_time": 1.9312317371368408,
+      "retrieval_time": 0.24480080604553223,
+      "generation_time": 2.2258598804473877,
+      "total_time": 2.47066068649292,
       "num_retrieved": 5,
       "precision_at_1": 1.0,
       "precision_at_3": 0.3333333333333333,
@@ -253,15 +253,15 @@
         "CMD",
         "CMD"
       ],
-      "answer_length": 503,
+      "answer_length": 737,
       "has_answer": true
     },
     {
       "query": "how to display file contents",
       "category": "file_operations",
-      "retrieval_time": 0.21275711059570312,
-      "generation_time": 8.33548355102539,
-      "total_time": 8.548240661621094,
+      "retrieval_time": 0.22314953804016113,
+      "generation_time": 1.703237533569336,
+      "total_time": 1.926387071609497,
       "num_retrieved": 5,
       "precision_at_1": 1.0,
       "precision_at_3": 0.3333333333333333,
@@ -274,9 +274,9 @@
       "retrieved_commands": [
         "TYPE",
         "HTML",
-        "displayed",
-        "with",
-        "file"
+        "opens",
+        "file.",
+        "OPENFILES"
       ],
       "retrieved_platforms": [
         "CMD",
@@ -285,15 +285,15 @@
         "PowerShell",
         "CMD"
       ],
-      "answer_length": 423,
+      "answer_length": 396,
       "has_answer": true
     },
     {
       "query": "how to check disk space",
       "category": "system",
-      "retrieval_time": 0.24382495880126953,
-      "generation_time": 10.01440954208374,
-      "total_time": 10.25823450088501,
+      "retrieval_time": 0.21141266822814941,
+      "generation_time": 6.606773853302002,
+      "total_time": 6.818186521530151,
       "num_retrieved": 5,
       "precision_at_1": 0.0,
       "precision_at_3": 0.0,
@@ -308,107 +308,107 @@
         "available",
         "FREEDISK",
         "cumulative",
-        "have"
+        "quotacheck"
       ],
       "retrieved_platforms": [
         "CMD",
         "CMD",
         "CMD",
         "CMD",
-        "CMD"
+        "Bash"
       ],
-      "answer_length": 132,
+      "answer_length": 773,
       "has_answer": true
     },
     {
       "query": "how to compress files",
       "category": "file_operations",
-      "retrieval_time": 0.2231903076171875,
-      "generation_time": 4.851667881011963,
-      "total_time": 5.07485818862915,
+      "retrieval_time": 0.2099754810333252,
+      "generation_time": 5.575178861618042,
+      "total_time": 5.785154342651367,
       "num_retrieved": 5,
       "precision_at_1": 1.0,
-      "precision_at_3": 0.6666666666666666,
+      "precision_at_3": 1.0,
       "precision_at_5": 0.8,
       "recall_at_1": 0.25,
-      "recall_at_3": 0.25,
+      "recall_at_3": 0.5,
       "recall_at_5": 0.5,
       "mrr": 1.0,
       "platform_accuracy": 1.6666666666666667,
       "retrieved_commands": [
         "gzip",
-        "directory",
         "bzip2",
         "COMPACT",
-        "zip"
+        "zip",
+        "cab"
       ],
       "retrieved_platforms": [
         "Bash",
-        "CMD",
         "Bash",
         "CMD",
-        "Bash"
+        "Bash",
+        "CMD"
       ],
-      "answer_length": 1316,
+      "answer_length": 2208,
       "has_answer": true
     },
     {
       "query": "how to view command history",
       "category": "shell",
-      "retrieval_time": 0.23734307289123535,
-      "generation_time": 4.030476331710815,
-      "total_time": 4.267819404602051,
+      "retrieval_time": 0.2213442325592041,
+      "generation_time": 2.3176896572113037,
+      "total_time": 2.539033889770508,
       "num_retrieved": 5,
       "precision_at_1": 0.0,
-      "precision_at_3": 0.3333333333333333,
-      "precision_at_5": 0.6,
+      "precision_at_3": 0.6666666666666666,
+      "precision_at_5": 0.8,
       "recall_at_1": 0.0,
       "recall_at_3": 0.3333333333333333,
       "recall_at_5": 0.6666666666666666,
-      "mrr": 0.3333333333333333,
+      "mrr": 0.5,
       "platform_accuracy": 1.6666666666666667,
       "retrieved_commands": [
         "program",
-        "display",
         "history",
         "history",
-        "doskey"
+        "doskey",
+        "history"
       ],
       "retrieved_platforms": [
         "CMD",
-        "CMD",
         "PowerShell",
         "Bash",
+        "CMD",
         "CMD"
       ],
-      "answer_length": 930,
+      "answer_length": 639,
       "has_answer": true
     }
   ],
   "aggregated_metrics": {
     "overall": {
-      "precision_at_1": 0.6666666666666666,
+      "precision_at_1": 0.5833333333333334,
       "precision_at_3": 0.5,
-      "precision_at_5": 0.4666666666666667,
-      "recall_at_1": 0.3680555555555556,
-      "recall_at_3": 0.3958333333333333,
-      "recall_at_5": 0.4444444444444444,
-      "mrr": 0.6944444444444444,
-      "platform_accuracy": 1.7361111111111112,
-      "avg_retrieval_time": 0.2342301607131958,
-      "avg_generation_time": 4.696605046590169,
-      "avg_total_time": 4.930835207303365,
-      "avg_answer_length": 719.4166666666666,
+      "precision_at_5": 0.43333333333333335,
+      "recall_at_1": 0.2847222222222222,
+      "recall_at_3": 0.3333333333333333,
+      "recall_at_5": 0.3611111111111111,
+      "mrr": 0.625,
+      "platform_accuracy": 1.6944444444444444,
+      "avg_retrieval_time": 0.24926946560541788,
+      "avg_generation_time": 4.495625178019206,
+      "avg_total_time": 4.744894643624623,
+      "avg_answer_length": 884.25,
       "answer_success_rate": 1.0
     },
     "std_dev": {
-      "std_retrieval_time": 0.023577194666175465,
-      "std_generation_time": 3.5971826214098552
+      "std_retrieval_time": 0.0405972988625368,
+      "std_generation_time": 5.067874826489582
     },
     "by_category": {
       "file_operations": {
         "count": 6,
-        "avg_precision_at_5": 0.5666666666666667,
+        "avg_precision_at_5": 0.6333333333333333,
         "avg_recall_at_5": 0.5277777777777778,
         "avg_mrr": 1.0
       },
@@ -432,15 +432,15 @@
       },
       "version_control": {
         "count": 1,
-        "avg_precision_at_5": 1.0,
-        "avg_recall_at_5": 1.0,
-        "avg_mrr": 1.0
+        "avg_precision_at_5": 0.0,
+        "avg_recall_at_5": 0.0,
+        "avg_mrr": 0.0
       },
       "shell": {
         "count": 1,
-        "avg_precision_at_5": 0.6,
+        "avg_precision_at_5": 0.8,
         "avg_recall_at_5": 0.6666666666666666,
-        "avg_mrr": 0.3333333333333333
+        "avg_mrr": 0.5
       }
     },
     "total_queries": 12

@@ -1,0 +1,380 @@
+{
+  "evaluation_date": "2025-10-28T12:43:41.890877",
+  "database": "vector_store_cleaned",
+  "total_documents": 22776,
+  "total_queries": 12,
+  "overall_metrics": {
+    "precision_1": 0.75,
+    "precision_3": 0.5555555555555555,
+    "precision_5": 0.46666666666666673,
+    "recall_1": 0.2111111111111111,
+    "recall_3": 0.4388888888888889,
+    "recall_5": 0.6083333333333333,
+    "f1_score": 0.5233465608465608,
+    "mrr": 0.7708333333333334,
+    "avg_retrieval_time_ms": 280.87174892425537
+  },
+  "category_results": {
+    "File Operations": {
+      "queries": 6,
+      "precision_5": 0.6,
+      "recall_5": 0.7444444444444445,
+      "f1_score": 0.6611111111111111,
+      "mrr": 1.0
+    },
+    "Navigation": {
+      "queries": 1,
+      "precision_5": 0.2,
+      "recall_5": 0.3333333333333333,
+      "f1_score": 0.25,
+      "mrr": 0.25
+    },
+    "Search": {
+      "queries": 2,
+      "precision_5": 0.8,
+      "recall_5": 1.0,
+      "f1_score": 0.8888888888888888,
+      "mrr": 1.0
+    },
+    "System": {
+      "queries": 2,
+      "precision_5": 0.0,
+      "recall_5": 0.0,
+      "f1_score": 0.0,
+      "mrr": 0.0
+    },
+    "Version Control": {
+      "queries": 1,
+      "precision_5": 0.2,
+      "recall_5": 0.5,
+      "f1_score": 0.28571428571428575,
+      "mrr": 1.0
+    }
+  },
+  "detailed_results": [
+    {
+      "query": "how to list files in a directory",
+      "category": "File Operations",
+      "retrieval_time_ms": 376.3103485107422,
+      "precision_1": 1.0,
+      "precision_3": 1.0,
+      "precision_5": 0.8,
+      "recall_1": 0.25,
+      "recall_3": 0.75,
+      "recall_5": 1.0,
+      "mrr": 1.0,
+      "f1_score": 0.888888888888889,
+      "retrieved_commands": [
+        "DIR",
+        "dir",
+        "dir",
+        "forfiles",
+        "dir"
+      ],
+      "distances": [
+        0.7113784551620483,
+        0.7237573266029358,
+        0.8052729964256287,
+        0.8110910058021545,
+        0.8215160965919495
+      ]
+    },
+    {
+      "query": "how to change directory",
+      "category": "Navigation",
+      "retrieval_time_ms": 264.1143798828125,
+      "precision_1": 0.0,
+      "precision_3": 0.0,
+      "precision_5": 0.2,
+      "recall_1": 0.0,
+      "recall_3": 0.0,
+      "recall_5": 0.3333333333333333,
+      "mrr": 0.25,
+      "f1_score": 0.25,
+      "retrieved_commands": [
+        "disk.",
+        "subdirectories.",
+        "rmdir",
+        "chdir",
+        "mkdir"
+      ],
+      "distances": [
+        0.8834971189498901,
+        0.908095121383667,
+        0.9528604745864868,
+        0.9558144807815552,
+        0.9671733379364014
+      ]
+    },
+    {
+      "query": "how to copy files",
+      "category": "File Operations",
+      "retrieval_time_ms": 252.52032279968262,
+      "precision_1": 1.0,
+      "precision_3": 1.0,
+      "precision_5": 0.8,
+      "recall_1": 0.2,
+      "recall_3": 0.6,
+      "recall_5": 0.8,
+      "mrr": 1.0,
+      "f1_score": 0.8000000000000002,
+      "retrieved_commands": [
+        "XCOPY",
+        "robocopy",
+        "copying",
+        "folders.",
+        "ROBOCOPY"
+      ],
+      "distances": [
+        0.6830986142158508,
+        0.7534329295158386,
+        0.7566864490509033,
+        0.7631946802139282,
+        0.8084110617637634
+      ]
+    },
+    {
+      "query": "how to delete a file",
+      "category": "File Operations",
+      "retrieval_time_ms": 307.6310157775879,
+      "precision_1": 1.0,
+      "precision_3": 1.0,
+      "precision_5": 1.0,
+      "recall_1": 0.25,
+      "recall_3": 0.75,
+      "recall_5": 1.25,
+      "mrr": 1.0,
+      "f1_score": 1.1111111111111112,
+      "retrieved_commands": [
+        "del",
+        "delete",
+        "delete",
+        "delete",
+        "delete"
+      ],
+      "distances": [
+        0.7487988471984863,
+        0.814059853553772,
+        0.814059853553772,
+        0.8284671306610107,
+        0.8284671306610107
+      ]
+    },
+    {
+      "query": "how to find text in files",
+      "category": "Search",
+      "retrieval_time_ms": 283.33282470703125,
+      "precision_1": 1.0,
+      "precision_3": 1.0,
+      "precision_5": 1.0,
+      "recall_1": 0.25,
+      "recall_3": 0.75,
+      "recall_5": 1.25,
+      "mrr": 1.0,
+      "f1_score": 1.1111111111111112,
+      "retrieved_commands": [
+        "findstr",
+        "FINDSTR",
+        "FIND",
+        "findstr",
+        "find"
+      ],
+      "distances": [
+        0.7115839123725891,
+        0.7529155015945435,
+        0.7912372350692749,
+        0.8783849477767944,
+        0.9234341979026794
+      ]
+    },
+    {
+      "query": "how to see running processes",
+      "category": "System",
+      "retrieval_time_ms": 307.1298599243164,
+      "precision_1": 0.0,
+      "precision_3": 0.0,
+      "precision_5": 0.0,
+      "recall_1": 0.0,
+      "recall_3": 0.0,
+      "recall_5": 0.0,
+      "mrr": 0.0,
+      "f1_score": 0,
+      "retrieved_commands": [
+        "their",
+        "cmdlets",
+        "processes",
+        "processes",
+        "processes"
+      ],
+      "distances": [
+        0.7039626836776733,
+        0.7922056913375854,
+        0.7974483370780945,
+        0.801714301109314,
+        0.801714301109314
+      ]
+    },
+    {
+      "query": "how to commit changes in git",
+      "category": "Version Control",
+      "retrieval_time_ms": 246.65307998657227,
+      "precision_1": 1.0,
+      "precision_3": 0.3333333333333333,
+      "precision_5": 0.2,
+      "recall_1": 0.5,
+      "recall_3": 0.5,
+      "recall_5": 0.5,
+      "mrr": 1.0,
+      "f1_score": 0.28571428571428575,
+      "retrieved_commands": [
+        "commit",
+        "existing",
+        "alternative",
+        "other",
+        "found"
+      ],
+      "distances": [
+        0.948880136013031,
+        0.9639058709144592,
+        0.9662575125694275,
+        0.9770706295967102,
+        0.9906367063522339
+      ]
+    },
+    {
+      "query": "how to create a new directory",
+      "category": "File Operations",
+      "retrieval_time_ms": 242.16032028198242,
+      "precision_1": 1.0,
+      "precision_3": 0.6666666666666666,
+      "precision_5": 0.4,
+      "recall_1": 0.25,
+      "recall_3": 0.5,
+      "recall_5": 0.5,
+      "mrr": 1.0,
+      "f1_score": 0.4444444444444445,
+      "retrieved_commands": [
+        "mkdir",
+        "MD",
+        "creates",
+        "create",
+        "rem"
+      ],
+      "distances": [
+        0.6356120705604553,
+        0.7876378893852234,
+        0.9017690420150757,
+        0.9065818786621094,
+        0.9464553594589233
+      ]
+    },
+    {
+      "query": "how to display file contents",
+      "category": "File Operations",
+      "retrieval_time_ms": 328.2766342163086,
+      "precision_1": 1.0,
+      "precision_3": 0.3333333333333333,
+      "precision_5": 0.2,
+      "recall_1": 0.25,
+      "recall_3": 0.25,
+      "recall_5": 0.25,
+      "mrr": 1.0,
+      "f1_score": 0.22222222222222224,
+      "retrieved_commands": [
+        "TYPE",
+        "HTML",
+        "opens",
+        "file.",
+        "OPENFILES"
+      ],
+      "distances": [
+        0.8640328645706177,
+        0.8766636252403259,
+        0.9305403828620911,
+        0.9490800499916077,
+        0.9564433097839355
+      ]
+    },
+    {
+      "query": "how to check disk space",
+      "category": "System",
+      "retrieval_time_ms": 245.42951583862305,
+      "precision_1": 0.0,
+      "precision_3": 0.0,
+      "precision_5": 0.0,
+      "recall_1": 0.0,
+      "recall_3": 0.0,
+      "recall_5": 0.0,
+      "mrr": 0.0,
+      "f1_score": 0,
+      "retrieved_commands": [
+        "disk",
+        "available",
+        "FREEDISK",
+        "cumulative",
+        "quotacheck"
+      ],
+      "distances": [
+        0.6814603209495544,
+        0.7850770354270935,
+        0.8063601851463318,
+        0.831039547920227,
+        0.9056894183158875
+      ]
+    },
+    {
+      "query": "how to move files",
+      "category": "File Operations",
+      "retrieval_time_ms": 266.5677070617676,
+      "precision_1": 1.0,
+      "precision_3": 0.6666666666666666,
+      "precision_5": 0.4,
+      "recall_1": 0.3333333333333333,
+      "recall_3": 0.6666666666666666,
+      "recall_5": 0.6666666666666666,
+      "mrr": 1.0,
+      "f1_score": 0.5,
+      "retrieved_commands": [
+        "MOVE",
+        "move",
+        "object",
+        "mkdir",
+        "robocopy"
+      ],
+      "distances": [
+        0.7939411401748657,
+        0.9822126626968384,
+        1.0347071886062622,
+        1.038649320602417,
+        1.0571589469909668
+      ]
+    },
+    {
+      "query": "how to search for files",
+      "category": "Search",
+      "retrieval_time_ms": 250.3349781036377,
+      "precision_1": 1.0,
+      "precision_3": 0.6666666666666666,
+      "precision_5": 0.6,
+      "recall_1": 0.25,
+      "recall_3": 0.5,
+      "recall_5": 0.75,
+      "mrr": 1.0,
+      "f1_score": 0.6666666666666665,
+      "retrieved_commands": [
+        "FINDSTR",
+        "find",
+        "improves",
+        "FIND",
+        "fsutil"
+      ],
+      "distances": [
+        0.7660616636276245,
+        0.804646372795105,
+        0.8695929050445557,
+        0.890760600566864,
+        0.9023625254631042
+      ]
+    }
+  ]
+}

@@ -87,8 +87,8 @@ def get_rag_pipeline():
         env_path = os.path.join(ragm_path, ".env")
         load_dotenv(env_path)
         
-        # Initialize pipeline
-        vector_db_path = os.path.join(ragm_path, "database", "vector_store")
+        # Initialize pipeline with cleaned vector database
+        vector_db_path = os.path.join(ragm_path, "database", "vector_store_cleaned")
         pipeline = RAGPipeline(
             vector_db_path=vector_db_path,
             api_key=os.getenv("GOOGLE_API_KEY")
